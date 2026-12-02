@@ -13986,7 +13986,7 @@
     "source_image": "gustav-flaubert-01.png",
     "filename_stem": "gustav-flaubert-01",
     "quote": "Exuberance is better than taste.",
-    "author": "Gustav Flaubert",
+    "author": "Gustave Flaubert",
     "year": "2014",
     "publication": "The Making of Mona",
     "notes": "",
@@ -14079,7 +14079,7 @@
     "source_image": "gustav-flaubert.png",
     "filename_stem": "gustav-flaubert",
     "quote": "The more words there are on a gallery wall next to a picture, the worse the picture.",
-    "author": "Gustav Flaubert",
+    "author": "Gustave Flaubert",
     "year": "2014",
     "publication": "The Making of Mona",
     "notes": "",
@@ -59914,6 +59914,365 @@
       }
     ],
     "id": "quote_1161",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Reading is a conversation. Lunatics engage in imaginary dialogues which they hear echoing somewhere in their minds; readers engage in a similar dialogue provoked silently by words on a page.",
+    "author": "Alberto Manguel",
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "book_author": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "weighted_tags": [
+      {
+        "tag": "reading",
+        "weight": 1
+      },
+      {
+        "tag": "books",
+        "weight": 1
+      },
+      {
+        "tag": "words",
+        "weight": 1
+      },
+      {
+        "tag": "language",
+        "weight": 1
+      },
+      {
+        "tag": "dialogue",
+        "weight": 1
+      }
+    ],
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "id": "quote_1162",
+    "confidence": 1,
+    "needs_review": false,
+    "notes": "",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read."
+  },
+  {
+    "quote": "I discovered with scorn the ephemeral nature of glory.",
+    "author": "Simone de Beauvoir",
+    "book_author": "Alberto Manguel",
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read.",
+    "weighted_tags": [
+      {
+        "tag": "memory",
+        "weight": 1
+      },
+      {
+        "tag": "time",
+        "weight": 1
+      },
+      {
+        "tag": "humanity",
+        "weight": 1
+      },
+      {
+        "tag": "perception",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1163",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": "Original text garbled in source (OCR tail 'iẠỊi'); trimmed to the sentence."
+  },
+  {
+    "quote": "I’ve a grand memory for forgetting...",
+    "author": "Robert Louis Stevenson",
+    "book_author": "Alberto Manguel",
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read.",
+    "weighted_tags": [
+      {
+        "tag": "memory",
+        "weight": 1
+      },
+      {
+        "tag": "the past",
+        "weight": 1
+      },
+      {
+        "tag": "humour",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1164",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Invisibility seems to me the condition of elegance.",
+    "author": "Jean Cocteau",
+    "book_author": "Alberto Manguel",
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read.",
+    "weighted_tags": [
+      {
+        "tag": "beauty",
+        "weight": 1
+      },
+      {
+        "tag": "design",
+        "weight": 1
+      },
+      {
+        "tag": "simplicity",
+        "weight": 1
+      },
+      {
+        "tag": "perception",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1165",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "We are accustomed that men will mock what they don’t understand.",
+    "author": "Johann Wolfgang von Goethe",
+    "book_author": "Alberto Manguel",
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read.",
+    "weighted_tags": [
+      {
+        "tag": "understanding",
+        "weight": 1
+      },
+      {
+        "tag": "ignorance",
+        "weight": 1
+      },
+      {
+        "tag": "humanity",
+        "weight": 1
+      },
+      {
+        "tag": "knowledge",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1166",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Snow is a fictitious cleanliness.",
+    "author": "Johann Wolfgang von Goethe",
+    "book_author": "Alberto Manguel",
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read.",
+    "weighted_tags": [
+      {
+        "tag": "nature",
+        "weight": 1
+      },
+      {
+        "tag": "perception",
+        "weight": 1
+      },
+      {
+        "tag": "beauty",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1167",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Contentment requires a certain lack of curiosity.",
+    "author": "Alberto Manguel",
+    "book_author": null,
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read.",
+    "weighted_tags": [
+      {
+        "tag": "curiosity",
+        "weight": 1
+      },
+      {
+        "tag": "happiness",
+        "weight": 1
+      },
+      {
+        "tag": "knowledge",
+        "weight": 1
+      },
+      {
+        "tag": "doubt",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1168",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Our mission in life is not to succeed, but to continue to fail in the best of spirits.",
+    "author": "Robert Louis Stevenson",
+    "book_author": "Alberto Manguel",
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read.",
+    "weighted_tags": [
+      {
+        "tag": "failure",
+        "weight": 1
+      },
+      {
+        "tag": "success",
+        "weight": 1
+      },
+      {
+        "tag": "spirit",
+        "weight": 1
+      },
+      {
+        "tag": "life",
+        "weight": 1
+      },
+      {
+        "tag": "purpose",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1169",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Yes, stupidity consists in the desire to conclude.",
+    "author": "Gustave Flaubert",
+    "book_author": "Alberto Manguel",
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read.",
+    "weighted_tags": [
+      {
+        "tag": "stupidity",
+        "weight": 1
+      },
+      {
+        "tag": "certainty",
+        "weight": 1
+      },
+      {
+        "tag": "doubt",
+        "weight": 1
+      },
+      {
+        "tag": "thinking",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1170",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Curse the details, posterity is blind to them all.",
+    "author": "Voltaire",
+    "book_author": "Alberto Manguel",
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read.",
+    "weighted_tags": [
+      {
+        "tag": "history",
+        "weight": 1
+      },
+      {
+        "tag": "time",
+        "weight": 1
+      },
+      {
+        "tag": "memory",
+        "weight": 1
+      },
+      {
+        "tag": "the past",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1171",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": "Manguel’s rendering of “Malheur aux détails, la postérité les néglige tous.”"
+  },
+  {
+    "quote": "Frankness is a dead man’s primary virtue.",
+    "author": "Machado de Assis",
+    "book_author": "Alberto Manguel",
+    "publication": "A Reading Diary",
+    "year": "2004",
+    "isbn": null,
+    "cover_url": "covers/a-reading-diary.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/4915288",
+    "book_description": "The must-have literary book of the season! Over the course of a year, the bestselling author of A History of Reading spends a month with each of his 12 favourite books, allowing us to observe both the heart of the reading experience and how life around us can be illuminated by what we read.",
+    "weighted_tags": [
+      {
+        "tag": "honesty",
+        "weight": 1
+      },
+      {
+        "tag": "truth",
+        "weight": 1
+      },
+      {
+        "tag": "death",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1172",
     "confidence": 1.0,
     "needs_review": false,
     "notes": ""
