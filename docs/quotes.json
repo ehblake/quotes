@@ -60276,5 +60276,77 @@
     "confidence": 1.0,
     "needs_review": false,
     "notes": ""
+  },
+  {
+    "quote": "You become brief because you have more things to say than time to say them in. One of the chief arts is that of knowing what to neglect.",
+    "author": "Samuel Butler",
+    "book_author": null,
+    "publication": "Note-Books",
+    "year": "1912",
+    "isbn": null,
+    "cover_url": "covers/note-books.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/419098.The_Note_Books_Of_Samuel_Butler",
+    "weighted_tags": [
+      {
+        "tag": "writing",
+        "weight": 1
+      },
+      {
+        "tag": "simplicity",
+        "weight": 1
+      },
+      {
+        "tag": "time",
+        "weight": 1
+      },
+      {
+        "tag": "words",
+        "weight": 1
+      },
+      {
+        "tag": "editing",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1173",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "True art always crops up where you least expect it.",
+    "author": "Jean Dubuffet",
+    "book_author": null,
+    "publication": "Art Brut: Jean Dubuffet’s Revolution in Art",
+    "year": "2019",
+    "isbn": "9789080604490",
+    "cover_url": "covers/art-brut-jean-dubuffets-revolution-in-art.webp",
+    "goodreads_url": null,
+    "weighted_tags": [
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "artists",
+        "weight": 1
+      },
+      {
+        "tag": "creativity",
+        "weight": 1
+      },
+      {
+        "tag": "the new",
+        "weight": 1
+      },
+      {
+        "tag": "surprise",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1174",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
   }
 ]

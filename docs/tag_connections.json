@@ -15,11 +15,11 @@
       },
       {
         "tag": "design",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "creativity",
-        "score": 2.7732
+        "score": 2.7609
       }
     ],
     "quote_count": 6
@@ -28,51 +28,51 @@
     "related": [
       {
         "tag": "ideas",
-        "score": 10.2966
+        "score": 10.2594
       },
       {
         "tag": "design",
-        "score": 8.3113
+        "score": 8.2758
       },
       {
         "tag": "making",
-        "score": 6.9081
-      },
-      {
-        "tag": "thinking",
-        "score": 5.9882
+        "score": 6.8813
       },
       {
         "tag": "art",
-        "score": 5.6157
+        "score": 5.9605
+      },
+      {
+        "tag": "thinking",
+        "score": 5.9605
       },
       {
         "tag": "invention",
-        "score": 5.2493
-      },
-      {
-        "tag": "problem solving",
-        "score": 4.7152
+        "score": 5.2293
       },
       {
         "tag": "the new",
-        "score": 4.356
+        "score": 5.0585
+      },
+      {
+        "tag": "problem solving",
+        "score": 4.6972
       },
       {
         "tag": "imagination",
-        "score": 4.2986
+        "score": 4.2786
       },
       {
         "tag": "work",
-        "score": 3.984
+        "score": 3.9623
       },
       {
         "tag": "collaboration",
-        "score": 3.8477
+        "score": 3.8322
       },
       {
         "tag": "childhood",
-        "score": 3.6626
+        "score": 3.6471
       },
       {
         "tag": "play",
@@ -87,41 +87,41 @@
         "score": 3.5
       }
     ],
-    "quote_count": 77
+    "quote_count": 78
   },
   "design": {
     "related": [
       {
         "tag": "creativity",
-        "score": 8.3113
+        "score": 8.2758
       },
       {
         "tag": "simplicity",
-        "score": 6.2479
+        "score": 6.0117
       },
       {
         "tag": "problem solving",
-        "score": 6.0086
+        "score": 6.0117
       },
       {
         "tag": "ideas",
-        "score": 5.5092
+        "score": 5.5133
       },
       {
         "tag": "storytelling",
-        "score": 4.7905
+        "score": 4.7941
       },
       {
         "tag": "difficulty",
-        "score": 4.2568
+        "score": 4.2595
       },
       {
         "tag": "beauty",
-        "score": 3.3787
+        "score": 3.3811
       },
       {
         "tag": "mistakes",
-        "score": 3.2678
+        "score": 3.2702
       },
       {
         "tag": "simplification",
@@ -137,19 +137,19 @@
       },
       {
         "tag": "perfection",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "originality",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "problems",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "architecture",
-        "score": 2.9936
+        "score": 2.9955
       }
     ],
     "quote_count": 63
@@ -158,11 +158,11 @@
     "related": [
       {
         "tag": "design",
-        "score": 6.2479
+        "score": 6.0117
       },
       {
         "tag": "difficulty",
-        "score": 4.558
+        "score": 4.4132
       },
       {
         "tag": "complexity",
@@ -177,29 +177,37 @@
         "score": 4.0
       },
       {
+        "tag": "writing",
+        "score": 3.3252
+      },
+      {
+        "tag": "words",
+        "score": 3.1249
+      },
+      {
         "tag": "creativity",
-        "score": 2.6038
+        "score": 2.4449
       }
     ],
-    "quote_count": 7
+    "quote_count": 8
   },
   "vision": {
     "related": [
       {
         "tag": "seeing",
-        "score": 10.8494
+        "score": 10.8542
       },
       {
         "tag": "looking",
-        "score": 6.4959
+        "score": 6.499
       },
       {
         "tag": "perception",
-        "score": 5.6265
+        "score": 5.6299
       },
       {
         "tag": "understanding",
-        "score": 4.7659
+        "score": 4.7695
       },
       {
         "tag": "painting",
@@ -211,15 +219,15 @@
       },
       {
         "tag": "darkness",
-        "score": 3.9408
-      },
-      {
-        "tag": "artists",
-        "score": 3.6084
+        "score": 3.9432
       },
       {
         "tag": "creativity",
         "score": 3.5
+      },
+      {
+        "tag": "artists",
+        "score": 3.4945
       },
       {
         "tag": "wonder",
@@ -227,23 +235,23 @@
       },
       {
         "tag": "connections",
-        "score": 2.9097
+        "score": 2.9116
       },
       {
         "tag": "media",
-        "score": 2.8469
+        "score": 2.8488
       },
       {
         "tag": "perspective",
-        "score": 2.8241
+        "score": 2.8265
       },
       {
         "tag": "cities",
-        "score": 2.443
+        "score": 2.4449
       },
       {
         "tag": "change",
-        "score": 2.1398
+        "score": 2.1422
       }
     ],
     "quote_count": 24
@@ -252,15 +260,15 @@
     "related": [
       {
         "tag": "words",
-        "score": 13.3716
+        "score": 13.2956
       },
       {
         "tag": "writing",
-        "score": 6.22
+        "score": 6.1601
       },
       {
         "tag": "understanding",
-        "score": 5.1261
+        "score": 5.1303
       },
       {
         "tag": "talking",
@@ -272,15 +280,15 @@
       },
       {
         "tag": "clarity",
-        "score": 3.6929
+        "score": 3.6948
       },
       {
         "tag": "definition",
-        "score": 3.6929
+        "score": 3.6948
       },
       {
         "tag": "truth",
-        "score": 3.5162
+        "score": 3.5195
       },
       {
         "tag": "wit",
@@ -292,23 +300,23 @@
       },
       {
         "tag": "originality",
-        "score": 3.4926
+        "score": 3.4945
       },
       {
         "tag": "cities",
-        "score": 2.9366
+        "score": 2.939
       },
       {
         "tag": "reality",
-        "score": 2.5246
+        "score": 2.527
       },
       {
         "tag": "media",
-        "score": 2.2858
+        "score": 2.2877
       },
       {
         "tag": "intelligence",
-        "score": 1.9249
+        "score": 1.9268
       }
     ],
     "quote_count": 40
@@ -317,19 +325,19 @@
     "related": [
       {
         "tag": "language",
-        "score": 13.3716
+        "score": 13.2956
       },
       {
         "tag": "writing",
-        "score": 5.5576
+        "score": 6.0529
       },
       {
         "tag": "understanding",
-        "score": 4.623
+        "score": 4.5715
       },
       {
         "tag": "talking",
-        "score": 4.2269
+        "score": 4.1959
       },
       {
         "tag": "wit",
@@ -337,60 +345,60 @@
       },
       {
         "tag": "clarity",
-        "score": 3.6658
+        "score": 3.6412
       },
       {
         "tag": "definition",
-        "score": 3.6658
+        "score": 3.6412
+      },
+      {
+        "tag": "simplicity",
+        "score": 3.1249
       },
       {
         "tag": "ideas",
-        "score": 2.9144
+        "score": 2.8784
       },
       {
         "tag": "truth",
-        "score": 2.8668
+        "score": 2.8267
       },
       {
         "tag": "action",
-        "score": 2.5347
+        "score": 2.5102
       },
       {
         "tag": "reality",
-        "score": 2.4904
+        "score": 2.4594
       },
       {
         "tag": "the mind",
-        "score": 2.4589
+        "score": 2.4344
       },
       {
         "tag": "wisdom",
-        "score": 2.0382
+        "score": 2.0137
       },
       {
         "tag": "intelligence",
-        "score": 1.8978
-      },
-      {
-        "tag": "cities",
-        "score": 1.8547
+        "score": 1.8732
       }
     ],
-    "quote_count": 41
+    "quote_count": 42
   },
   "looking": {
     "related": [
       {
         "tag": "seeing",
-        "score": 7.3954
+        "score": 7.399
       },
       {
         "tag": "vision",
-        "score": 6.4959
+        "score": 6.499
       },
       {
         "tag": "perspective",
-        "score": 4.3941
+        "score": 4.3969
       },
       {
         "tag": "eyes",
@@ -398,7 +406,7 @@
       },
       {
         "tag": "the self",
-        "score": 4.0084
+        "score": 4.0108
       },
       {
         "tag": "art",
@@ -406,11 +414,11 @@
       },
       {
         "tag": "discovery",
-        "score": 3.6498
+        "score": 3.6517
       },
       {
         "tag": "perception",
-        "score": 3.6096
+        "score": 3.612
       },
       {
         "tag": "wonder",
@@ -426,11 +434,11 @@
       },
       {
         "tag": "cities",
-        "score": 2.8884
+        "score": 2.8903
       },
       {
         "tag": "life",
-        "score": 1.2363
+        "score": 1.2382
       }
     ],
     "quote_count": 16
@@ -439,43 +447,43 @@
     "related": [
       {
         "tag": "technology",
-        "score": 4.3927
+        "score": 4.3958
       },
       {
         "tag": "society",
-        "score": 4.2537
+        "score": 4.257
       },
       {
         "tag": "culture",
-        "score": 4.2135
+        "score": 4.2159
       },
       {
         "tag": "information",
-        "score": 3.9244
+        "score": 3.9263
       },
       {
         "tag": "the senses",
-        "score": 3.6084
+        "score": 3.6103
       },
       {
         "tag": "truth",
-        "score": 3.5407
+        "score": 3.5435
       },
       {
         "tag": "progress",
-        "score": 3.1936
+        "score": 3.196
       },
       {
         "tag": "vision",
-        "score": 2.8469
+        "score": 2.8488
       },
       {
         "tag": "change",
-        "score": 2.5386
+        "score": 2.541
       },
       {
         "tag": "language",
-        "score": 2.2858
+        "score": 2.2877
       }
     ],
     "quote_count": 18
@@ -484,27 +492,27 @@
     "related": [
       {
         "tag": "collapse",
-        "score": 5.4074
+        "score": 5.4094
       },
       {
         "tag": "decay",
-        "score": 5.2014
+        "score": 5.2038
       },
       {
         "tag": "evil",
-        "score": 4.0312
+        "score": 4.0331
       },
       {
         "tag": "humanity",
-        "score": 3.4854
+        "score": 3.4878
       },
       {
         "tag": "death",
-        "score": 2.8243
+        "score": 2.8262
       },
       {
         "tag": "society",
-        "score": 2.2322
+        "score": 2.2341
       }
     ],
     "quote_count": 7
@@ -513,63 +521,63 @@
     "related": [
       {
         "tag": "culture",
-        "score": 8.2775
+        "score": 8.2824
       },
       {
         "tag": "humanity",
-        "score": 5.979
+        "score": 5.9846
       },
       {
         "tag": "progress",
-        "score": 5.5581
+        "score": 5.5628
       },
       {
         "tag": "civilisation",
-        "score": 5.3974
+        "score": 5.4007
       },
       {
         "tag": "pessimism",
-        "score": 4.6431
+        "score": 4.6462
       },
       {
         "tag": "collapse",
-        "score": 4.6336
+        "score": 4.6364
       },
       {
         "tag": "stupidity",
-        "score": 4.5713
+        "score": 4.5753
       },
       {
         "tag": "humankind",
-        "score": 4.5026
+        "score": 4.5066
       },
       {
         "tag": "media",
-        "score": 4.2537
+        "score": 4.257
       },
       {
         "tag": "madness",
-        "score": 4.0403
+        "score": 4.0434
       },
       {
         "tag": "america",
-        "score": 3.9537
+        "score": 3.9571
       },
       {
         "tag": "decay",
-        "score": 3.8745
+        "score": 3.8781
       },
       {
         "tag": "control",
-        "score": 3.6145
+        "score": 3.6179
       },
       {
         "tag": "technology",
-        "score": 3.5993
+        "score": 3.6036
       },
       {
         "tag": "order",
-        "score": 3.4013
+        "score": 3.4044
       }
     ],
     "quote_count": 108
@@ -578,31 +586,31 @@
     "related": [
       {
         "tag": "collapse",
-        "score": 7.9142
+        "score": 7.9173
       },
       {
         "tag": "doom",
-        "score": 6.6722
+        "score": 6.6753
       },
       {
         "tag": "death",
-        "score": 6.6153
+        "score": 6.6195
       },
       {
         "tag": "civilisation",
-        "score": 5.9276
+        "score": 5.9304
       },
       {
         "tag": "ruin",
-        "score": 5.2014
+        "score": 5.2038
       },
       {
         "tag": "destruction",
-        "score": 5.0736
+        "score": 5.0764
       },
       {
         "tag": "entropy",
-        "score": 4.2914
+        "score": 4.2933
       },
       {
         "tag": "garbage",
@@ -610,31 +618,31 @@
       },
       {
         "tag": "society",
-        "score": 3.8745
+        "score": 3.8781
       },
       {
         "tag": "time",
-        "score": 3.4621
+        "score": 3.4404
       },
       {
         "tag": "cities",
-        "score": 3.3824
+        "score": 3.3848
       },
       {
         "tag": "the world",
-        "score": 2.8204
+        "score": 2.8228
       },
       {
         "tag": "libraries",
-        "score": 2.5233
+        "score": 2.5252
       },
       {
         "tag": "culture",
-        "score": 2.3698
+        "score": 2.3717
       },
       {
         "tag": "capitalism",
-        "score": 2.1537
+        "score": 2.1556
       }
     ],
     "quote_count": 29
@@ -643,15 +651,15 @@
     "related": [
       {
         "tag": "society",
-        "score": 8.2775
+        "score": 8.2824
       },
       {
         "tag": "progress",
-        "score": 4.6038
+        "score": 4.6069
       },
       {
         "tag": "media",
-        "score": 4.2135
+        "score": 4.2159
       },
       {
         "tag": "civilisation",
@@ -659,7 +667,7 @@
       },
       {
         "tag": "collapse",
-        "score": 4.1006
+        "score": 4.1025
       },
       {
         "tag": "music",
@@ -671,35 +679,35 @@
       },
       {
         "tag": "learning",
-        "score": 3.743
+        "score": 3.7458
       },
       {
         "tag": "individuality",
-        "score": 3.0063
+        "score": 3.0087
       },
       {
         "tag": "america",
-        "score": 2.7243
+        "score": 2.7262
       },
       {
         "tag": "decay",
-        "score": 2.3698
+        "score": 2.3717
       },
       {
         "tag": "change",
-        "score": 2.1988
+        "score": 2.2012
       },
       {
         "tag": "knowledge",
-        "score": 2.1286
+        "score": 2.131
       },
       {
         "tag": "history",
-        "score": 2.0443
+        "score": 2.0462
       },
       {
         "tag": "books",
-        "score": 1.8394
+        "score": 1.8413
       }
     ],
     "quote_count": 23
@@ -708,19 +716,19 @@
     "related": [
       {
         "tag": "decay",
-        "score": 7.9142
+        "score": 7.9173
       },
       {
         "tag": "ruin",
-        "score": 5.4074
+        "score": 5.4094
       },
       {
         "tag": "society",
-        "score": 4.6336
+        "score": 4.6364
       },
       {
         "tag": "culture",
-        "score": 4.1006
+        "score": 4.1025
       }
     ],
     "quote_count": 6
@@ -729,23 +737,23 @@
     "related": [
       {
         "tag": "opinion",
-        "score": 5.5096
+        "score": 5.5124
       },
       {
         "tag": "views",
-        "score": 5.3078
+        "score": 5.3102
       },
       {
         "tag": "uncertainty",
-        "score": 4.8571
+        "score": 4.8599
       },
       {
         "tag": "seeing",
-        "score": 4.5238
+        "score": 4.5272
       },
       {
         "tag": "looking",
-        "score": 4.3941
+        "score": 4.3969
       },
       {
         "tag": "attitude",
@@ -753,39 +761,39 @@
       },
       {
         "tag": "individuality",
-        "score": 3.5205
+        "score": 3.5236
       },
       {
         "tag": "doubt",
-        "score": 3.4756
+        "score": 3.478
       },
       {
         "tag": "facts",
-        "score": 3.4756
+        "score": 3.478
       },
       {
         "tag": "storytelling",
-        "score": 3.2786
+        "score": 3.2814
       },
       {
         "tag": "values",
-        "score": 2.8701
+        "score": 2.872
       },
       {
         "tag": "vision",
-        "score": 2.8241
+        "score": 2.8265
       },
       {
         "tag": "museums",
-        "score": 2.3847
+        "score": 2.3866
       },
       {
         "tag": "rebellion",
-        "score": 2.3089
+        "score": 2.3108
       },
       {
         "tag": "memory",
-        "score": 2.3011
+        "score": 2.3035
       }
     ],
     "quote_count": 47
@@ -794,7 +802,7 @@
     "related": [
       {
         "tag": "storytelling",
-        "score": 5.5314
+        "score": 5.5338
       },
       {
         "tag": "meaning",
@@ -831,7 +839,7 @@
       },
       {
         "tag": "creativity",
-        "score": 2.3278
+        "score": 2.3155
       }
     ],
     "quote_count": 9
@@ -861,35 +869,35 @@
     "related": [
       {
         "tag": "direction",
-        "score": 6.0914
+        "score": 6.0947
       },
       {
         "tag": "existence",
-        "score": 5.487
+        "score": 5.4915
       },
       {
         "tag": "meaning",
-        "score": 5.3315
+        "score": 5.3343
       },
       {
         "tag": "why",
-        "score": 5.3315
+        "score": 5.3343
       },
       {
         "tag": "life",
-        "score": 5.0062
+        "score": 5.0107
       },
       {
         "tag": "values",
-        "score": 4.3396
+        "score": 4.342
       },
       {
         "tag": "literature",
-        "score": 4.0614
+        "score": 4.0638
       },
       {
         "tag": "art",
-        "score": 3.2701
+        "score": 3.2288
       },
       {
         "tag": "jobs",
@@ -897,27 +905,27 @@
       },
       {
         "tag": "books",
-        "score": 2.841
+        "score": 2.8438
       },
       {
         "tag": "spirit",
-        "score": 2.7732
+        "score": 2.7751
       },
       {
         "tag": "storytelling",
-        "score": 2.5812
+        "score": 2.5836
       },
       {
         "tag": "america",
-        "score": 2.0629
+        "score": 2.0648
       },
       {
         "tag": "making",
-        "score": 2.0629
+        "score": 2.0648
       },
       {
         "tag": "perspective",
-        "score": 2.0484
+        "score": 2.0508
       }
     ],
     "quote_count": 42
@@ -926,11 +934,11 @@
     "related": [
       {
         "tag": "writing",
-        "score": 4.4327
+        "score": 4.4027
       },
       {
         "tag": "ideas",
-        "score": 4.1006
+        "score": 4.1025
       },
       {
         "tag": "art",
@@ -951,47 +959,47 @@
     "related": [
       {
         "tag": "creativity",
-        "score": 10.2966
+        "score": 10.2594
       },
       {
         "tag": "thinking",
-        "score": 8.574
+        "score": 8.5787
       },
       {
         "tag": "invention",
-        "score": 6.1723
+        "score": 6.1754
       },
       {
         "tag": "design",
-        "score": 5.5092
+        "score": 5.5133
       },
       {
         "tag": "walking",
-        "score": 5.2752
+        "score": 5.2785
       },
       {
         "tag": "the new",
-        "score": 5.1851
+        "score": 5.0345
       },
       {
         "tag": "the mind",
-        "score": 4.5326
+        "score": 4.5354
       },
       {
         "tag": "imagination",
-        "score": 4.3311
+        "score": 4.3339
       },
       {
         "tag": "connections",
-        "score": 4.3311
+        "score": 4.3339
       },
       {
         "tag": "expression",
-        "score": 4.1006
+        "score": 4.1025
       },
       {
         "tag": "making",
-        "score": 3.9911
+        "score": 3.9939
       },
       {
         "tag": "collaboration",
@@ -1003,11 +1011,11 @@
       },
       {
         "tag": "books",
-        "score": 3.3997
+        "score": 3.4028
       },
       {
         "tag": "libraries",
-        "score": 3.1066
+        "score": 3.109
       }
     ],
     "quote_count": 46
@@ -1016,15 +1024,15 @@
     "related": [
       {
         "tag": "artists",
-        "score": 7.7401
+        "score": 8.3193
       },
       {
         "tag": "creativity",
-        "score": 5.6157
+        "score": 5.9605
       },
       {
         "tag": "painting",
-        "score": 5.3681
+        "score": 5.3325
       },
       {
         "tag": "expression",
@@ -1044,7 +1052,7 @@
       },
       {
         "tag": "the unknown",
-        "score": 3.6717
+        "score": 3.6361
       },
       {
         "tag": "architecture",
@@ -1052,11 +1060,11 @@
       },
       {
         "tag": "making",
-        "score": 3.3787
+        "score": 3.3432
       },
       {
         "tag": "purpose",
-        "score": 3.2701
+        "score": 3.2288
       },
       {
         "tag": "the senses",
@@ -1064,56 +1072,56 @@
       },
       {
         "tag": "beauty",
-        "score": 2.8469
+        "score": 2.8187
       },
       {
         "tag": "museums",
-        "score": 2.6776
+        "score": 2.6494
       },
       {
         "tag": "seeing",
-        "score": 2.6316
+        "score": 2.596
       }
     ],
-    "quote_count": 36
+    "quote_count": 37
   },
   "thinking": {
     "related": [
       {
         "tag": "ideas",
-        "score": 8.574
+        "score": 8.5787
       },
       {
         "tag": "creativity",
-        "score": 5.9882
+        "score": 5.9605
       },
       {
         "tag": "problem solving",
-        "score": 5.8946
+        "score": 5.8974
       },
       {
         "tag": "the mind",
-        "score": 5.8359
+        "score": 5.839
       },
       {
         "tag": "thought",
-        "score": 5.6395
+        "score": 5.6419
       },
       {
         "tag": "knowledge",
-        "score": 4.9703
+        "score": 4.9743
       },
       {
         "tag": "walking",
-        "score": 4.9207
+        "score": 4.9238
       },
       {
         "tag": "the brain",
-        "score": 4.883
+        "score": 4.8858
       },
       {
         "tag": "understanding",
-        "score": 4.3782
+        "score": 4.382
       },
       {
         "tag": "logic",
@@ -1125,19 +1133,19 @@
       },
       {
         "tag": "philosophy",
-        "score": 3.0171
+        "score": 3.019
       },
       {
         "tag": "the self",
-        "score": 2.8464
+        "score": 2.8488
       },
       {
         "tag": "design",
-        "score": 2.5735
+        "score": 2.5763
       },
       {
         "tag": "imagination",
-        "score": 2.4342
+        "score": 2.4361
       }
     ],
     "quote_count": 37
@@ -1146,23 +1154,23 @@
     "related": [
       {
         "tag": "seeing",
-        "score": 8.6012
+        "score": 8.6057
       },
       {
         "tag": "vision",
-        "score": 5.6265
+        "score": 5.6299
       },
       {
         "tag": "beauty",
-        "score": 5.1166
+        "score": 5.1194
       },
       {
         "tag": "the self",
-        "score": 4.4544
+        "score": 4.4575
       },
       {
         "tag": "eyes",
-        "score": 3.9381
+        "score": 3.94
       },
       {
         "tag": "depth",
@@ -1174,35 +1182,35 @@
       },
       {
         "tag": "looking",
-        "score": 3.6096
+        "score": 3.612
       },
       {
         "tag": "expectations",
-        "score": 3.4926
+        "score": 3.4945
       },
       {
         "tag": "movement",
-        "score": 3.1766
+        "score": 3.1785
       },
       {
         "tag": "understanding",
-        "score": 3.166
+        "score": 3.1694
       },
       {
         "tag": "consciousness",
-        "score": 3.0472
+        "score": 3.0491
       },
       {
         "tag": "the brain",
-        "score": 2.4861
+        "score": 2.488
       },
       {
         "tag": "nature",
-        "score": 2.4856
+        "score": 2.488
       },
       {
         "tag": "existence",
-        "score": 2.352
+        "score": 2.3552
       }
     ],
     "quote_count": 40
@@ -1219,7 +1227,7 @@
       },
       {
         "tag": "media",
-        "score": 3.6084
+        "score": 3.6103
       },
       {
         "tag": "looking",
@@ -1235,11 +1243,11 @@
       },
       {
         "tag": "books",
-        "score": 2.554
+        "score": 2.5559
       },
       {
         "tag": "design",
-        "score": 2.2322
+        "score": 2.2341
       }
     ],
     "quote_count": 12
@@ -1248,15 +1256,15 @@
     "related": [
       {
         "tag": "creativity",
-        "score": 6.9081
+        "score": 6.8813
       },
       {
         "tag": "action",
-        "score": 4.688
+        "score": 4.6904
       },
       {
         "tag": "ideas",
-        "score": 3.9911
+        "score": 3.9939
       },
       {
         "tag": "process",
@@ -1268,7 +1276,7 @@
       },
       {
         "tag": "art",
-        "score": 3.3787
+        "score": 3.3432
       },
       {
         "tag": "life",
@@ -1280,7 +1288,7 @@
       },
       {
         "tag": "direction",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "architecture",
@@ -1288,19 +1296,19 @@
       },
       {
         "tag": "work",
-        "score": 2.4697
+        "score": 2.4716
       },
       {
         "tag": "writing",
-        "score": 2.295
+        "score": 2.265
       },
       {
         "tag": "purpose",
-        "score": 2.0629
+        "score": 2.0648
       },
       {
         "tag": "design",
-        "score": 1.6175
+        "score": 1.6194
       }
     ],
     "quote_count": 21
@@ -1309,23 +1317,23 @@
     "related": [
       {
         "tag": "wonder",
-        "score": 5.3547
+        "score": 5.3575
       },
       {
         "tag": "technology",
-        "score": 4.6485
+        "score": 4.6518
       },
       {
         "tag": "learning",
-        "score": 4.5668
+        "score": 4.5699
       },
       {
         "tag": "curiosity",
-        "score": 4.3768
+        "score": 4.3792
       },
       {
         "tag": "knowledge",
-        "score": 4.3365
+        "score": 4.3399
       },
       {
         "tag": "mathematics",
@@ -1333,7 +1341,7 @@
       },
       {
         "tag": "progress",
-        "score": 3.7762
+        "score": 3.779
       },
       {
         "tag": "logic",
@@ -1345,15 +1353,15 @@
       },
       {
         "tag": "truth",
-        "score": 3.1462
+        "score": 3.149
       },
       {
         "tag": "facts",
-        "score": 3.094
+        "score": 3.0959
       },
       {
         "tag": "the unknown",
-        "score": 2.9565
+        "score": 2.9584
       },
       {
         "tag": "complexity",
@@ -1361,11 +1369,11 @@
       },
       {
         "tag": "the future",
-        "score": 2.195
+        "score": 2.1969
       },
       {
         "tag": "nature",
-        "score": 2.1323
+        "score": 2.1342
       }
     ],
     "quote_count": 23
@@ -1374,43 +1382,43 @@
     "related": [
       {
         "tag": "wonder",
-        "score": 12.2824
+        "score": 12.2868
       },
       {
         "tag": "knowledge",
-        "score": 5.7092
+        "score": 5.7128
       },
       {
         "tag": "science",
-        "score": 4.3768
+        "score": 4.3792
       },
       {
         "tag": "the unknown",
-        "score": 3.3551
+        "score": 3.357
       },
       {
         "tag": "education",
-        "score": 3.3551
+        "score": 3.357
       },
       {
         "tag": "learning",
-        "score": 3.3283
+        "score": 3.3307
       },
       {
         "tag": "happiness",
-        "score": 3.0719
+        "score": 3.0738
       },
       {
         "tag": "experience",
-        "score": 2.7312
+        "score": 2.7331
       },
       {
         "tag": "truth",
-        "score": 1.7849
+        "score": 1.7868
       },
       {
         "tag": "understanding",
-        "score": 1.5872
+        "score": 1.5891
       }
     ],
     "quote_count": 16
@@ -1419,19 +1427,19 @@
     "related": [
       {
         "tag": "curiosity",
-        "score": 12.2824
+        "score": 12.2868
       },
       {
         "tag": "the unknown",
-        "score": 5.8412
+        "score": 5.844
       },
       {
         "tag": "science",
-        "score": 5.3547
+        "score": 5.3575
       },
       {
         "tag": "experience",
-        "score": 4.9271
+        "score": 4.9299
       },
       {
         "tag": "beauty",
@@ -1451,7 +1459,7 @@
       },
       {
         "tag": "education",
-        "score": 3.2257
+        "score": 3.2277
       },
       {
         "tag": "looking",
@@ -1463,7 +1471,7 @@
       },
       {
         "tag": "learning",
-        "score": 3.1651
+        "score": 3.1675
       },
       {
         "tag": "creativity",
@@ -1471,11 +1479,11 @@
       },
       {
         "tag": "knowledge",
-        "score": 2.4684
+        "score": 2.4708
       },
       {
         "tag": "understanding",
-        "score": 2.4016
+        "score": 2.404
       }
     ],
     "quote_count": 18
@@ -1484,19 +1492,19 @@
     "related": [
       {
         "tag": "wonder",
-        "score": 5.8412
+        "score": 5.844
       },
       {
         "tag": "experience",
-        "score": 5.0191
+        "score": 5.0218
       },
       {
         "tag": "adventure",
-        "score": 3.8715
+        "score": 3.8734
       },
       {
         "tag": "art",
-        "score": 3.6717
+        "score": 3.6361
       },
       {
         "tag": "dreams",
@@ -1508,31 +1516,31 @@
       },
       {
         "tag": "knowledge",
-        "score": 3.4206
+        "score": 3.4234
       },
       {
         "tag": "curiosity",
-        "score": 3.3551
+        "score": 3.357
       },
       {
         "tag": "science",
-        "score": 2.9565
+        "score": 2.9584
       },
       {
         "tag": "life",
-        "score": 2.8289
+        "score": 2.8316
       },
       {
         "tag": "perception",
-        "score": 2.3486
+        "score": 2.3505
       },
       {
         "tag": "understanding",
-        "score": 1.5206
+        "score": 1.5225
       },
       {
         "tag": "existence",
-        "score": 1.3756
+        "score": 1.3775
       }
     ],
     "quote_count": 17
@@ -1541,63 +1549,63 @@
     "related": [
       {
         "tag": "learning",
-        "score": 8.4228
+        "score": 8.4282
       },
       {
         "tag": "understanding",
-        "score": 8.082
+        "score": 8.0877
       },
       {
         "tag": "wisdom",
-        "score": 6.6751
+        "score": 6.6793
       },
       {
         "tag": "ignorance",
-        "score": 6.0649
+        "score": 6.0689
       },
       {
         "tag": "curiosity",
-        "score": 5.7092
+        "score": 5.7128
       },
       {
         "tag": "thinking",
-        "score": 4.9703
+        "score": 4.9743
       },
       {
         "tag": "books",
-        "score": 4.4195
+        "score": 4.4235
       },
       {
         "tag": "science",
-        "score": 4.3365
+        "score": 4.3399
       },
       {
         "tag": "education",
-        "score": 4.2079
+        "score": 4.211
       },
       {
         "tag": "intelligence",
-        "score": 4.1742
+        "score": 4.1776
       },
       {
         "tag": "uncertainty",
-        "score": 3.9811
+        "score": 3.9839
       },
       {
         "tag": "experience",
-        "score": 3.8195
+        "score": 3.8229
       },
       {
         "tag": "doubt",
-        "score": 3.622
+        "score": 3.6248
       },
       {
         "tag": "the unknown",
-        "score": 3.4206
+        "score": 3.4234
       },
       {
         "tag": "philosophy",
-        "score": 3.2831
+        "score": 3.2855
       }
     ],
     "quote_count": 81
@@ -1606,27 +1614,27 @@
     "related": [
       {
         "tag": "language",
-        "score": 6.22
+        "score": 6.1601
       },
       {
         "tag": "words",
-        "score": 5.5576
+        "score": 6.0529
       },
       {
         "tag": "literature",
-        "score": 5.5182
+        "score": 5.4743
       },
       {
         "tag": "storytelling",
-        "score": 4.6299
+        "score": 4.5811
       },
       {
         "tag": "expression",
-        "score": 4.4327
+        "score": 4.4027
       },
       {
         "tag": "wit",
-        "score": 4.1166
+        "score": 4.0867
       },
       {
         "tag": "poetry",
@@ -1634,44 +1642,44 @@
       },
       {
         "tag": "books",
-        "score": 3.9412
+        "score": 3.8924
+      },
+      {
+        "tag": "simplicity",
+        "score": 3.3252
       },
       {
         "tag": "creativity",
-        "score": 2.3867
+        "score": 2.3221
       },
       {
         "tag": "making",
-        "score": 2.295
+        "score": 2.265
       },
       {
         "tag": "reading",
-        "score": 2.0604
+        "score": 2.0304
       },
       {
         "tag": "death",
-        "score": 1.9352
+        "score": 1.8974
       },
       {
         "tag": "life",
-        "score": 1.7136
+        "score": 1.6697
       },
       {
         "tag": "art",
-        "score": 1.7029
-      },
-      {
-        "tag": "purpose",
-        "score": 1.5336
+        "score": 1.6429
       }
     ],
-    "quote_count": 34
+    "quote_count": 35
   },
   "the world": {
     "related": [
       {
         "tag": "existence",
-        "score": 5.2837
+        "score": 5.288
       },
       {
         "tag": "earth",
@@ -1679,19 +1687,19 @@
       },
       {
         "tag": "change",
-        "score": 3.9619
+        "score": 3.9655
       },
       {
         "tag": "life",
-        "score": 3.5606
+        "score": 3.5644
       },
       {
         "tag": "birth",
-        "score": 3.5205
+        "score": 3.5224
       },
       {
         "tag": "understanding",
-        "score": 3.2153
+        "score": 3.2186
       },
       {
         "tag": "the sea",
@@ -1707,27 +1715,27 @@
       },
       {
         "tag": "decay",
-        "score": 2.8204
+        "score": 2.8228
       },
       {
         "tag": "doom",
-        "score": 2.759
+        "score": 2.7609
       },
       {
         "tag": "madness",
-        "score": 2.5897
+        "score": 2.5916
       },
       {
         "tag": "reality",
-        "score": 2.5597
+        "score": 2.5621
       },
       {
         "tag": "progress",
-        "score": 2.1219
+        "score": 2.1243
       },
       {
         "tag": "knowledge",
-        "score": 2.0845
+        "score": 2.0872
       }
     ],
     "quote_count": 39
@@ -1736,63 +1744,63 @@
     "related": [
       {
         "tag": "reading",
-        "score": 11.3922
+        "score": 11.3974
       },
       {
         "tag": "libraries",
-        "score": 10.1817
+        "score": 10.1864
       },
       {
         "tag": "connections",
-        "score": 5.9837
+        "score": 5.9871
       },
       {
         "tag": "collecting",
-        "score": 5.963
+        "score": 5.9661
       },
       {
         "tag": "knowledge",
-        "score": 4.4195
-      },
-      {
-        "tag": "writing",
-        "score": 3.9412
+        "score": 4.4235
       },
       {
         "tag": "literature",
-        "score": 3.9055
+        "score": 3.9079
+      },
+      {
+        "tag": "writing",
+        "score": 3.8924
       },
       {
         "tag": "ideas",
-        "score": 3.3997
+        "score": 3.4028
       },
       {
         "tag": "anarchy",
-        "score": 3.3155
+        "score": 3.3174
       },
       {
         "tag": "serendipity",
-        "score": 3.3155
+        "score": 3.3174
       },
       {
         "tag": "learning",
-        "score": 3.2865
+        "score": 3.2896
       },
       {
         "tag": "purpose",
-        "score": 2.841
+        "score": 2.8438
       },
       {
         "tag": "spirit",
-        "score": 2.6496
+        "score": 2.6515
       },
       {
         "tag": "the senses",
-        "score": 2.554
+        "score": 2.5559
       },
       {
         "tag": "discovery",
-        "score": 2.4661
+        "score": 2.468
       }
     ],
     "quote_count": 47
@@ -1801,19 +1809,19 @@
     "related": [
       {
         "tag": "bureaucracy",
-        "score": 5.4074
+        "score": 5.4094
       },
       {
         "tag": "government",
-        "score": 4.8153
+        "score": 4.8172
       },
       {
         "tag": "libraries",
-        "score": 4.2541
+        "score": 4.256
       },
       {
         "tag": "order",
-        "score": 4.2541
+        "score": 4.256
       },
       {
         "tag": "freedom",
@@ -1825,7 +1833,7 @@
       },
       {
         "tag": "books",
-        "score": 3.3155
+        "score": 3.3174
       }
     ],
     "quote_count": 6
@@ -1834,27 +1842,27 @@
     "related": [
       {
         "tag": "books",
-        "score": 10.1817
+        "score": 10.1864
       },
       {
         "tag": "collecting",
-        "score": 6.3722
+        "score": 6.375
       },
       {
         "tag": "connections",
-        "score": 5.6716
+        "score": 5.6744
       },
       {
         "tag": "reading",
-        "score": 4.9878
+        "score": 4.9906
       },
       {
         "tag": "anarchy",
-        "score": 4.2541
+        "score": 4.256
       },
       {
         "tag": "serendipity",
-        "score": 4.2541
+        "score": 4.256
       },
       {
         "tag": "museums",
@@ -1862,27 +1870,27 @@
       },
       {
         "tag": "ideas",
-        "score": 3.1066
+        "score": 3.109
       },
       {
         "tag": "order",
-        "score": 2.9315
+        "score": 2.9334
       },
       {
         "tag": "death",
-        "score": 2.6707
+        "score": 2.6731
       },
       {
         "tag": "decay",
-        "score": 2.5233
+        "score": 2.5252
       },
       {
         "tag": "history",
-        "score": 2.1979
+        "score": 2.1998
       },
       {
         "tag": "humanity",
-        "score": 1.1636
+        "score": 1.1655
       }
     ],
     "quote_count": 20
@@ -1891,15 +1899,15 @@
     "related": [
       {
         "tag": "libraries",
-        "score": 6.3722
+        "score": 6.375
       },
       {
         "tag": "books",
-        "score": 5.963
+        "score": 5.9661
       },
       {
         "tag": "ownership",
-        "score": 4.7415
+        "score": 4.7435
       },
       {
         "tag": "museums",
@@ -1907,11 +1915,11 @@
       },
       {
         "tag": "connections",
-        "score": 3.7668
+        "score": 3.7687
       },
       {
         "tag": "ideas",
-        "score": 2.6732
+        "score": 2.6751
       }
     ],
     "quote_count": 11
@@ -1920,19 +1928,19 @@
     "related": [
       {
         "tag": "books",
-        "score": 11.3922
+        "score": 11.3974
       },
       {
         "tag": "libraries",
-        "score": 4.9878
+        "score": 4.9906
       },
       {
         "tag": "connections",
-        "score": 4.1228
+        "score": 4.1252
       },
       {
         "tag": "literature",
-        "score": 3.3
+        "score": 3.3019
       },
       {
         "tag": "interpretation",
@@ -1940,43 +1948,43 @@
       },
       {
         "tag": "the past",
-        "score": 2.3981
-      },
-      {
-        "tag": "writing",
-        "score": 2.0604
+        "score": 2.4
       },
       {
         "tag": "change",
-        "score": 2.0289
+        "score": 2.0313
+      },
+      {
+        "tag": "writing",
+        "score": 2.0304
       },
       {
         "tag": "knowledge",
-        "score": 1.9587
+        "score": 1.9611
       },
       {
         "tag": "language",
-        "score": 1.8819
-      },
-      {
-        "tag": "words",
-        "score": 1.8547
+        "score": 1.8838
       },
       {
         "tag": "purpose",
-        "score": 1.8283
+        "score": 1.8302
+      },
+      {
+        "tag": "words",
+        "score": 1.8302
       },
       {
         "tag": "learning",
-        "score": 1.6589
+        "score": 1.6608
       },
       {
         "tag": "truth",
-        "score": 1.2516
+        "score": 1.2535
       },
       {
         "tag": "time",
-        "score": 1.2363
+        "score": 1.223
       }
     ],
     "quote_count": 26
@@ -1985,15 +1993,15 @@
     "related": [
       {
         "tag": "time",
-        "score": 7.1244
+        "score": 7.0925
       },
       {
         "tag": "history",
-        "score": 6.781
+        "score": 6.785
       },
       {
         "tag": "the past",
-        "score": 6.5259
+        "score": 6.5295
       },
       {
         "tag": "age",
@@ -2009,39 +2017,39 @@
       },
       {
         "tag": "meaning",
-        "score": 3.0782
+        "score": 3.0801
       },
       {
         "tag": "change",
-        "score": 3.0049
+        "score": 3.008
       },
       {
         "tag": "chaos",
-        "score": 2.9735
+        "score": 2.9754
       },
       {
         "tag": "life",
-        "score": 2.8042
+        "score": 2.8075
       },
       {
         "tag": "the future",
-        "score": 2.7499
+        "score": 2.7523
       },
       {
         "tag": "perspective",
-        "score": 2.3011
+        "score": 2.3035
       },
       {
         "tag": "existence",
-        "score": 1.9685
+        "score": 1.9713
       },
       {
         "tag": "death",
-        "score": 1.895
+        "score": 1.8974
       },
       {
         "tag": "experience",
-        "score": 1.8713
+        "score": 1.8732
       }
     ],
     "quote_count": 35
@@ -2050,51 +2058,51 @@
     "related": [
       {
         "tag": "the future",
-        "score": 8.9936
+        "score": 8.9979
       },
       {
         "tag": "the present",
-        "score": 7.4536
+        "score": 7.4567
       },
       {
         "tag": "time",
-        "score": 7.1292
+        "score": 7.0992
       },
       {
         "tag": "history",
-        "score": 6.9512
+        "score": 6.955
       },
       {
         "tag": "memory",
-        "score": 6.5259
+        "score": 6.5295
       },
       {
         "tag": "change",
-        "score": 5.9895
+        "score": 5.9935
       },
       {
         "tag": "fear",
-        "score": 3.0782
+        "score": 3.0801
       },
       {
         "tag": "wisdom",
-        "score": 2.5816
+        "score": 2.5835
       },
       {
         "tag": "reading",
-        "score": 2.3981
+        "score": 2.4
       },
       {
         "tag": "seeing",
-        "score": 2.0407
+        "score": 2.0426
       },
       {
         "tag": "life",
-        "score": 1.5034
+        "score": 1.5058
       },
       {
         "tag": "death",
-        "score": 1.426
+        "score": 1.4279
       }
     ],
     "quote_count": 25
@@ -2103,15 +2111,15 @@
     "related": [
       {
         "tag": "interpretation",
-        "score": 5.5314
+        "score": 5.5338
       },
       {
         "tag": "design",
-        "score": 4.7905
+        "score": 4.7941
       },
       {
         "tag": "writing",
-        "score": 4.6299
+        "score": 4.5811
       },
       {
         "tag": "meaning",
@@ -2119,7 +2127,7 @@
       },
       {
         "tag": "perspective",
-        "score": 3.2786
+        "score": 3.2814
       },
       {
         "tag": "literature",
@@ -2127,39 +2135,39 @@
       },
       {
         "tag": "museums",
-        "score": 2.807
+        "score": 2.8089
       },
       {
         "tag": "facts",
-        "score": 2.7312
+        "score": 2.7331
       },
       {
         "tag": "history",
-        "score": 2.6839
+        "score": 2.6863
       },
       {
         "tag": "purpose",
-        "score": 2.5812
+        "score": 2.5836
       },
       {
         "tag": "experience",
-        "score": 1.9698
+        "score": 1.9717
       },
       {
         "tag": "truth",
-        "score": 1.8535
+        "score": 1.8559
       },
       {
         "tag": "memory",
-        "score": 1.8005
+        "score": 1.8024
       },
       {
         "tag": "reality",
-        "score": 1.8005
+        "score": 1.8024
       },
       {
         "tag": "life",
-        "score": 1.1613
+        "score": 1.1637
       }
     ],
     "quote_count": 32
@@ -2168,11 +2176,11 @@
     "related": [
       {
         "tag": "acceptance",
-        "score": 4.8153
+        "score": 4.8172
       },
       {
         "tag": "purpose",
-        "score": 4.3396
+        "score": 4.342
       },
       {
         "tag": "ethics",
@@ -2184,7 +2192,7 @@
       },
       {
         "tag": "wisdom",
-        "score": 3.704
+        "score": 3.7059
       },
       {
         "tag": "attitude",
@@ -2192,11 +2200,11 @@
       },
       {
         "tag": "society",
-        "score": 3.0304
+        "score": 3.0328
       },
       {
         "tag": "perspective",
-        "score": 2.8701
+        "score": 2.872
       }
     ],
     "quote_count": 9
@@ -2205,63 +2213,63 @@
     "related": [
       {
         "tag": "dreams",
-        "score": 6.662
+        "score": 6.6651
       },
       {
         "tag": "utopia",
-        "score": 4.9407
+        "score": 4.9431
       },
       {
         "tag": "truth",
-        "score": 3.776
+        "score": 3.7793
       },
       {
         "tag": "imagination",
-        "score": 3.7107
+        "score": 3.7131
       },
       {
         "tag": "consciousness",
-        "score": 3.1939
+        "score": 3.1958
       },
       {
         "tag": "action",
-        "score": 2.7085
+        "score": 2.7104
       },
       {
         "tag": "facts",
-        "score": 2.6327
+        "score": 2.6346
       },
       {
         "tag": "existence",
-        "score": 2.5912
+        "score": 2.5943
       },
       {
         "tag": "the world",
-        "score": 2.5597
+        "score": 2.5621
       },
       {
         "tag": "language",
-        "score": 2.5246
+        "score": 2.527
       },
       {
         "tag": "words",
-        "score": 2.4904
+        "score": 2.4594
       },
       {
         "tag": "falsehood",
-        "score": 2.3731
+        "score": 2.375
       },
       {
         "tag": "life",
-        "score": 2.2554
+        "score": 2.2585
       },
       {
         "tag": "cities",
-        "score": 2.0285
+        "score": 2.0304
       },
       {
         "tag": "experience",
-        "score": 1.8713
+        "score": 1.8732
       }
     ],
     "quote_count": 35
@@ -2270,27 +2278,27 @@
     "related": [
       {
         "tag": "falsehood",
-        "score": 9.2035
+        "score": 9.2082
       },
       {
         "tag": "facts",
-        "score": 7.9094
+        "score": 7.9136
       },
       {
         "tag": "honesty",
-        "score": 7.8662
+        "score": 7.8702
       },
       {
         "tag": "liars",
-        "score": 6.0337
+        "score": 6.0368
       },
       {
         "tag": "lying",
-        "score": 4.1739
+        "score": 4.1763
       },
       {
         "tag": "wisdom",
-        "score": 3.982
+        "score": 3.9851
       },
       {
         "tag": "certainty",
@@ -2298,15 +2306,15 @@
       },
       {
         "tag": "reality",
-        "score": 3.776
+        "score": 3.7793
       },
       {
         "tag": "media",
-        "score": 3.5407
+        "score": 3.5435
       },
       {
         "tag": "language",
-        "score": 3.5162
+        "score": 3.5195
       },
       {
         "tag": "ethics",
@@ -2318,15 +2326,15 @@
       },
       {
         "tag": "talking",
-        "score": 3.4658
+        "score": 3.4682
       },
       {
         "tag": "science",
-        "score": 3.1462
+        "score": 3.149
       },
       {
         "tag": "knowledge",
-        "score": 3.0523
+        "score": 3.0561
       }
     ],
     "quote_count": 71
@@ -2335,7 +2343,7 @@
     "related": [
       {
         "tag": "comfort",
-        "score": 6.0508
+        "score": 6.0532
       },
       {
         "tag": "gratitude",
@@ -2343,51 +2351,51 @@
       },
       {
         "tag": "suffering",
-        "score": 3.8197
+        "score": 3.8221
       },
       {
         "tag": "pain",
-        "score": 3.704
+        "score": 3.7059
       },
       {
         "tag": "pleasure",
-        "score": 3.3879
+        "score": 3.3898
       },
       {
         "tag": "society",
-        "score": 3.2306
+        "score": 3.2337
       },
       {
         "tag": "ageing",
-        "score": 3.1428
+        "score": 3.1447
       },
       {
         "tag": "doubt",
-        "score": 3.1428
+        "score": 3.1447
       },
       {
         "tag": "curiosity",
-        "score": 3.0719
+        "score": 3.0738
       },
       {
         "tag": "time",
-        "score": 2.3535
+        "score": 2.3368
       },
       {
         "tag": "art",
-        "score": 2.1811
+        "score": 2.1529
       },
       {
         "tag": "purpose",
-        "score": 2.0118
+        "score": 2.0137
       },
       {
         "tag": "life",
-        "score": 1.6806
+        "score": 1.683
       },
       {
         "tag": "knowledge",
-        "score": 1.2904
+        "score": 1.2923
       }
     ],
     "quote_count": 22
@@ -2417,7 +2425,7 @@
     "related": [
       {
         "tag": "happiness",
-        "score": 6.0508
+        "score": 6.0532
       },
       {
         "tag": "calmness",
@@ -2429,7 +2437,7 @@
       },
       {
         "tag": "society",
-        "score": 2.6018
+        "score": 2.6037
       }
     ],
     "quote_count": 5
@@ -2438,63 +2446,63 @@
     "related": [
       {
         "tag": "the self",
-        "score": 4.3248
+        "score": 4.3279
       },
       {
         "tag": "psychology",
-        "score": 4.1747
+        "score": 4.1766
       },
       {
         "tag": "uniqueness",
-        "score": 3.8586
+        "score": 3.8605
       },
       {
         "tag": "freedom",
-        "score": 3.6945
+        "score": 3.6969
       },
       {
         "tag": "modernity",
-        "score": 3.6135
+        "score": 3.6154
       },
       {
         "tag": "perspective",
-        "score": 3.5205
+        "score": 3.5236
       },
       {
         "tag": "originality",
-        "score": 3.4132
+        "score": 3.4151
       },
       {
         "tag": "culture",
-        "score": 3.0063
+        "score": 3.0087
       },
       {
         "tag": "philosophy",
-        "score": 2.852
+        "score": 2.8539
       },
       {
         "tag": "truth",
-        "score": 2.7814
+        "score": 2.7846
       },
       {
         "tag": "creativity",
-        "score": 2.6361
+        "score": 2.6161
       },
       {
         "tag": "humankind",
-        "score": 2.4646
+        "score": 2.467
       },
       {
         "tag": "rebellion",
-        "score": 2.4066
+        "score": 2.4085
       },
       {
         "tag": "death",
-        "score": 2.3317
+        "score": 2.3345
       },
       {
         "tag": "perception",
-        "score": 2.2393
+        "score": 2.2417
       }
     ],
     "quote_count": 43
@@ -2503,7 +2511,7 @@
     "related": [
       {
         "tag": "religion",
-        "score": 6.8062
+        "score": 6.809
       },
       {
         "tag": "heaven",
@@ -2511,11 +2519,11 @@
       },
       {
         "tag": "belief",
-        "score": 3.8087
+        "score": 3.8106
       },
       {
         "tag": "humankind",
-        "score": 2.9097
+        "score": 2.9116
       }
     ],
     "quote_count": 12
@@ -2549,7 +2557,7 @@
     "related": [
       {
         "tag": "revolution",
-        "score": 5.4074
+        "score": 5.4094
       }
     ],
     "quote_count": 3
@@ -2558,15 +2566,15 @@
     "related": [
       {
         "tag": "change",
-        "score": 7.8803
+        "score": 7.8845
       },
       {
         "tag": "fire",
-        "score": 5.4074
+        "score": 5.4094
       },
       {
         "tag": "rebellion",
-        "score": 5.1544
+        "score": 5.1568
       },
       {
         "tag": "anarchy",
@@ -2590,7 +2598,7 @@
       },
       {
         "tag": "creativity",
-        "score": 1.8424
+        "score": 1.8302
       }
     ],
     "quote_count": 14
@@ -2607,7 +2615,7 @@
       },
       {
         "tag": "society",
-        "score": 3.2701
+        "score": 3.2729
       },
       {
         "tag": "nighttime",
@@ -2615,15 +2623,15 @@
       },
       {
         "tag": "the past",
-        "score": 3.0782
+        "score": 3.0801
       },
       {
         "tag": "truth",
-        "score": 2.9994
+        "score": 3.0018
       },
       {
         "tag": "death",
-        "score": 2.0629
+        "score": 2.0648
       }
     ],
     "quote_count": 14
@@ -2632,23 +2640,23 @@
     "related": [
       {
         "tag": "chaos",
-        "score": 6.3722
+        "score": 6.375
       },
       {
         "tag": "control",
-        "score": 6.0229
+        "score": 6.026
       },
       {
         "tag": "rules",
-        "score": 5.9841
+        "score": 5.9869
       },
       {
         "tag": "anarchy",
-        "score": 4.2541
+        "score": 4.256
       },
       {
         "tag": "bureaucracy",
-        "score": 4.0848
+        "score": 4.0867
       },
       {
         "tag": "complexity",
@@ -2660,15 +2668,15 @@
       },
       {
         "tag": "government",
-        "score": 3.4926
+        "score": 3.4945
       },
       {
         "tag": "society",
-        "score": 3.4013
+        "score": 3.4044
       },
       {
         "tag": "rebellion",
-        "score": 3.2475
+        "score": 3.2494
       },
       {
         "tag": "mathematics",
@@ -2676,19 +2684,19 @@
       },
       {
         "tag": "connections",
-        "score": 3.11
+        "score": 3.1119
       },
       {
         "tag": "libraries",
-        "score": 2.9315
+        "score": 2.9334
       },
       {
         "tag": "power",
-        "score": 2.45
+        "score": 2.4519
       },
       {
         "tag": "nature",
-        "score": 2.2858
+        "score": 2.2877
       }
     ],
     "quote_count": 20
@@ -2697,31 +2705,31 @@
     "related": [
       {
         "tag": "order",
-        "score": 5.9841
+        "score": 5.9869
       },
       {
         "tag": "rebellion",
-        "score": 5.1544
+        "score": 5.1568
       },
       {
         "tag": "bureaucracy",
-        "score": 4.4766
+        "score": 4.4785
       },
       {
         "tag": "laws",
-        "score": 4.4766
+        "score": 4.4785
       },
       {
         "tag": "control",
-        "score": 4.4463
+        "score": 4.4487
       },
       {
         "tag": "power",
-        "score": 2.8419
+        "score": 2.8438
       },
       {
         "tag": "society",
-        "score": 2.418
+        "score": 2.4204
       }
     ],
     "quote_count": 14
@@ -2730,43 +2738,43 @@
     "related": [
       {
         "tag": "existence",
-        "score": 10.2474
+        "score": 10.2543
       },
       {
         "tag": "death",
-        "score": 6.263
+        "score": 6.2683
       },
       {
         "tag": "purpose",
-        "score": 5.0062
+        "score": 5.0107
       },
       {
         "tag": "experience",
-        "score": 4.6065
+        "score": 4.6105
       },
       {
         "tag": "suffering",
-        "score": 4.5375
+        "score": 4.5413
       },
       {
         "tag": "pain",
-        "score": 3.8523
+        "score": 3.8551
       },
       {
         "tag": "ageing",
-        "score": 3.7733
+        "score": 3.7764
       },
       {
         "tag": "time",
-        "score": 3.624
+        "score": 3.5931
       },
       {
         "tag": "the world",
-        "score": 3.5606
+        "score": 3.5644
       },
       {
         "tag": "birth",
-        "score": 3.4815
+        "score": 3.4839
       },
       {
         "tag": "making",
@@ -2774,19 +2782,19 @@
       },
       {
         "tag": "songs",
-        "score": 3.075
+        "score": 3.0769
       },
       {
         "tag": "paths",
-        "score": 2.9194
+        "score": 2.9218
       },
       {
         "tag": "the unknown",
-        "score": 2.8289
+        "score": 2.8316
       },
       {
         "tag": "memory",
-        "score": 2.8042
+        "score": 2.8075
       }
     ],
     "quote_count": 117
@@ -2795,63 +2803,63 @@
     "related": [
       {
         "tag": "time",
-        "score": 9.4345
+        "score": 9.393
       },
       {
         "tag": "revolution",
-        "score": 7.8803
+        "score": 7.8845
       },
       {
         "tag": "progress",
-        "score": 6.4742
+        "score": 6.4789
       },
       {
         "tag": "the past",
-        "score": 5.9895
+        "score": 5.9935
       },
       {
         "tag": "the future",
-        "score": 4.7811
+        "score": 4.7849
       },
       {
         "tag": "technology",
-        "score": 4.4399
+        "score": 4.4442
       },
       {
         "tag": "history",
-        "score": 3.9619
+        "score": 3.9655
       },
       {
         "tag": "the world",
-        "score": 3.9619
+        "score": 3.9655
       },
       {
         "tag": "evolution",
-        "score": 3.8477
+        "score": 3.8501
       },
       {
         "tag": "improvement",
-        "score": 3.8477
+        "score": 3.8501
       },
       {
         "tag": "acceptance",
-        "score": 3.6626
+        "score": 3.665
       },
       {
         "tag": "destruction",
-        "score": 3.5021
+        "score": 3.5049
       },
       {
         "tag": "the present",
-        "score": 3.4994
+        "score": 3.5018
       },
       {
         "tag": "memory",
-        "score": 3.0049
+        "score": 3.008
       },
       {
         "tag": "society",
-        "score": 2.9818
+        "score": 2.986
       }
     ],
     "quote_count": 77
@@ -2860,43 +2868,43 @@
     "related": [
       {
         "tag": "change",
-        "score": 9.4345
+        "score": 9.393
       },
       {
         "tag": "the past",
-        "score": 7.1292
+        "score": 7.0992
       },
       {
         "tag": "memory",
-        "score": 7.1244
+        "score": 7.0925
       },
       {
         "tag": "ageing",
-        "score": 6.0883
+        "score": 6.0632
       },
       {
         "tag": "history",
-        "score": 5.5848
+        "score": 5.5559
       },
       {
         "tag": "the present",
-        "score": 5.5584
+        "score": 5.5367
       },
       {
         "tag": "patience",
-        "score": 4.4072
+        "score": 4.3905
       },
       {
         "tag": "the future",
-        "score": 4.3868
+        "score": 4.3617
       },
       {
         "tag": "life",
-        "score": 3.624
+        "score": 3.5931
       },
       {
         "tag": "decay",
-        "score": 3.4621
+        "score": 3.4404
       },
       {
         "tag": "entropy",
@@ -2904,36 +2912,36 @@
       },
       {
         "tag": "doubt",
-        "score": 2.8843
+        "score": 2.8676
       },
       {
         "tag": "age",
-        "score": 2.8469
+        "score": 2.8337
       },
       {
         "tag": "evolution",
-        "score": 2.6776
+        "score": 2.6643
       },
       {
         "tag": "success",
-        "score": 2.6776
+        "score": 2.6643
       }
     ],
-    "quote_count": 72
+    "quote_count": 73
   },
   "history": {
     "related": [
       {
         "tag": "the past",
-        "score": 6.9512
+        "score": 6.955
       },
       {
         "tag": "memory",
-        "score": 6.781
+        "score": 6.785
       },
       {
         "tag": "time",
-        "score": 5.5848
+        "score": 5.5559
       },
       {
         "tag": "civilisation",
@@ -2941,47 +2949,47 @@
       },
       {
         "tag": "change",
-        "score": 3.9619
+        "score": 3.9655
       },
       {
         "tag": "death",
-        "score": 3.798
+        "score": 3.8014
       },
       {
         "tag": "rebellion",
-        "score": 3.7342
+        "score": 3.7366
       },
       {
         "tag": "power",
-        "score": 3.63
+        "score": 3.6328
       },
       {
         "tag": "politics",
-        "score": 3.5205
+        "score": 3.5224
       },
       {
         "tag": "control",
-        "score": 3.0261
+        "score": 3.0285
       },
       {
         "tag": "storytelling",
-        "score": 2.6839
+        "score": 2.6863
       },
       {
         "tag": "facts",
-        "score": 2.5139
+        "score": 2.5158
       },
       {
         "tag": "libraries",
-        "score": 2.1979
+        "score": 2.1998
       },
       {
         "tag": "wisdom",
-        "score": 2.0932
+        "score": 2.0951
       },
       {
         "tag": "culture",
-        "score": 2.0443
+        "score": 2.0462
       }
     ],
     "quote_count": 39
@@ -2990,15 +2998,15 @@
     "related": [
       {
         "tag": "paths",
-        "score": 8.0422
+        "score": 8.0453
       },
       {
         "tag": "purpose",
-        "score": 6.0914
+        "score": 6.0947
       },
       {
         "tag": "freedom",
-        "score": 3.439
+        "score": 3.4409
       },
       {
         "tag": "movement",
@@ -3006,23 +3014,23 @@
       },
       {
         "tag": "making",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "darkness",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "the future",
-        "score": 2.4643
+        "score": 2.4662
       },
       {
         "tag": "design",
-        "score": 1.7868
+        "score": 1.7887
       },
       {
         "tag": "existence",
-        "score": 1.3128
+        "score": 1.3147
       }
     ],
     "quote_count": 18
@@ -3031,27 +3039,27 @@
     "related": [
       {
         "tag": "direction",
-        "score": 8.0422
+        "score": 8.0453
       },
       {
         "tag": "wandering",
-        "score": 4.962
+        "score": 4.9639
       },
       {
         "tag": "darkness",
-        "score": 3.7551
+        "score": 3.757
       },
       {
         "tag": "the future",
-        "score": 3.2257
+        "score": 3.2277
       },
       {
         "tag": "life",
-        "score": 2.9194
+        "score": 2.9218
       },
       {
         "tag": "existence",
-        "score": 2.0741
+        "score": 2.076
       }
     ],
     "quote_count": 9
@@ -3060,27 +3068,27 @@
     "related": [
       {
         "tag": "liars",
-        "score": 9.4727
+        "score": 9.4761
       },
       {
         "tag": "truth",
-        "score": 9.2035
+        "score": 9.2082
       },
       {
         "tag": "lying",
-        "score": 8.6718
+        "score": 8.6749
       },
       {
         "tag": "honesty",
-        "score": 3.549
+        "score": 3.5509
       },
       {
         "tag": "the self",
-        "score": 2.5424
+        "score": 2.5443
       },
       {
         "tag": "reality",
-        "score": 2.3731
+        "score": 2.375
       }
     ],
     "quote_count": 19
@@ -3089,63 +3097,63 @@
     "related": [
       {
         "tag": "technology",
-        "score": 10.2811
+        "score": 10.2868
       },
       {
         "tag": "change",
-        "score": 6.4742
+        "score": 6.4789
       },
       {
         "tag": "machines",
-        "score": 6.0961
+        "score": 6.0992
       },
       {
         "tag": "society",
-        "score": 5.5581
+        "score": 5.5628
       },
       {
         "tag": "culture",
-        "score": 4.6038
+        "score": 4.6069
       },
       {
         "tag": "improvement",
-        "score": 4.5029
+        "score": 4.5053
       },
       {
         "tag": "science",
-        "score": 3.7762
+        "score": 3.779
       },
       {
         "tag": "destruction",
-        "score": 3.2729
+        "score": 3.2753
       },
       {
         "tag": "media",
-        "score": 3.1936
+        "score": 3.196
       },
       {
         "tag": "the future",
-        "score": 3.1472
+        "score": 3.15
       },
       {
         "tag": "information",
-        "score": 2.8469
+        "score": 2.8488
       },
       {
         "tag": "civilisation",
-        "score": 2.7312
+        "score": 2.7331
       },
       {
         "tag": "humanity",
-        "score": 2.4951
+        "score": 2.4985
       },
       {
         "tag": "the world",
-        "score": 2.1219
+        "score": 2.1243
       },
       {
         "tag": "capitalism",
-        "score": 1.6002
+        "score": 1.6021
       }
     ],
     "quote_count": 48
@@ -3154,35 +3162,35 @@
     "related": [
       {
         "tag": "progress",
-        "score": 10.2811
+        "score": 10.2868
       },
       {
         "tag": "machines",
-        "score": 7.7109
+        "score": 7.7147
       },
       {
         "tag": "the future",
-        "score": 5.5341
+        "score": 5.5381
       },
       {
         "tag": "science",
-        "score": 4.6485
-      },
-      {
-        "tag": "the new",
-        "score": 4.5326
+        "score": 4.6518
       },
       {
         "tag": "change",
-        "score": 4.4399
+        "score": 4.4442
       },
       {
         "tag": "media",
-        "score": 4.3927
+        "score": 4.3958
+      },
+      {
+        "tag": "the new",
+        "score": 4.382
       },
       {
         "tag": "society",
-        "score": 3.5993
+        "score": 3.6036
       },
       {
         "tag": "information",
@@ -3190,27 +3198,27 @@
       },
       {
         "tag": "humanity",
-        "score": 3.4293
+        "score": 3.4335
       },
       {
         "tag": "modernity",
-        "score": 3.094
+        "score": 3.0959
       },
       {
         "tag": "control",
-        "score": 3.058
+        "score": 3.0608
       },
       {
         "tag": "capitalism",
-        "score": 2.8756
+        "score": 2.8784
       },
       {
         "tag": "destruction",
-        "score": 2.7698
+        "score": 2.7722
       },
       {
         "tag": "evolution",
-        "score": 2.7243
+        "score": 2.7262
       }
     ],
     "quote_count": 69
@@ -3219,7 +3227,7 @@
     "related": [
       {
         "tag": "decay",
-        "score": 5.0736
+        "score": 5.0764
       },
       {
         "tag": "disaster",
@@ -3227,7 +3235,7 @@
       },
       {
         "tag": "death",
-        "score": 3.825
+        "score": 3.8278
       },
       {
         "tag": "danger",
@@ -3243,7 +3251,7 @@
       },
       {
         "tag": "change",
-        "score": 3.5021
+        "score": 3.5049
       },
       {
         "tag": "darkness",
@@ -3251,31 +3259,31 @@
       },
       {
         "tag": "progress",
-        "score": 3.2729
+        "score": 3.2753
       },
       {
         "tag": "humanity",
-        "score": 3.0815
+        "score": 3.0843
       },
       {
         "tag": "evil",
-        "score": 3.0564
+        "score": 3.0583
       },
       {
         "tag": "society",
-        "score": 2.9577
+        "score": 2.9604
       },
       {
         "tag": "control",
-        "score": 2.8649
+        "score": 2.8668
       },
       {
         "tag": "technology",
-        "score": 2.7698
+        "score": 2.7722
       },
       {
         "tag": "humankind",
-        "score": 2.5271
+        "score": 2.529
       }
     ],
     "quote_count": 17
@@ -3284,23 +3292,23 @@
     "related": [
       {
         "tag": "violence",
-        "score": 5.7165
+        "score": 5.7189
       },
       {
         "tag": "america",
-        "score": 4.688
+        "score": 4.6904
       },
       {
         "tag": "humanity",
-        "score": 4.1782
+        "score": 4.1813
       },
       {
         "tag": "truth",
-        "score": 2.9994
+        "score": 3.0018
       },
       {
         "tag": "society",
-        "score": 1.4708
+        "score": 1.4727
       }
     ],
     "quote_count": 14
@@ -3309,43 +3317,43 @@
     "related": [
       {
         "tag": "violence",
-        "score": 5.1544
+        "score": 5.1568
       },
       {
         "tag": "war",
-        "score": 4.688
+        "score": 4.6904
       },
       {
         "tag": "stupidity",
-        "score": 4.5256
+        "score": 4.5284
       },
       {
         "tag": "society",
-        "score": 3.9537
+        "score": 3.9571
       },
       {
         "tag": "capitalism",
-        "score": 3.7271
+        "score": 3.7295
       },
       {
         "tag": "culture",
-        "score": 2.7243
+        "score": 2.7262
       },
       {
         "tag": "humankind",
-        "score": 2.295
+        "score": 2.2969
       },
       {
         "tag": "purpose",
-        "score": 2.0629
+        "score": 2.0648
       },
       {
         "tag": "existence",
-        "score": 1.1435
+        "score": 1.1454
       },
       {
         "tag": "humanity",
-        "score": 1.11
+        "score": 1.1119
       }
     ],
     "quote_count": 21
@@ -3354,51 +3362,51 @@
     "related": [
       {
         "tag": "power",
-        "score": 8.0843
+        "score": 8.0883
       },
       {
         "tag": "order",
-        "score": 6.0229
+        "score": 6.026
       },
       {
         "tag": "government",
-        "score": 5.873
+        "score": 5.8758
       },
       {
         "tag": "bureaucracy",
-        "score": 5.4071
+        "score": 5.4096
       },
       {
         "tag": "rules",
-        "score": 4.4463
+        "score": 4.4487
       },
       {
         "tag": "authority",
-        "score": 4.009
+        "score": 4.0109
       },
       {
         "tag": "society",
-        "score": 3.6145
+        "score": 3.6179
       },
       {
         "tag": "action",
-        "score": 3.0782
+        "score": 3.0801
       },
       {
         "tag": "technology",
-        "score": 3.058
+        "score": 3.0608
       },
       {
         "tag": "history",
-        "score": 3.0261
+        "score": 3.0285
       },
       {
         "tag": "destruction",
-        "score": 2.8649
+        "score": 2.8668
       },
       {
         "tag": "capitalism",
-        "score": 2.3167
+        "score": 2.3186
       }
     ],
     "quote_count": 25
@@ -3407,11 +3415,11 @@
     "related": [
       {
         "tag": "language",
-        "score": 3.6929
+        "score": 3.6948
       },
       {
         "tag": "words",
-        "score": 3.6658
+        "score": 3.6412
       },
       {
         "tag": "simplification",
@@ -3419,7 +3427,7 @@
       },
       {
         "tag": "understanding",
-        "score": 2.8649
+        "score": 2.8668
       }
     ],
     "quote_count": 5
@@ -3428,35 +3436,35 @@
     "related": [
       {
         "tag": "knowledge",
-        "score": 8.082
+        "score": 8.0877
       },
       {
         "tag": "seeing",
-        "score": 5.3787
+        "score": 5.3829
       },
       {
         "tag": "language",
-        "score": 5.1261
+        "score": 5.1303
       },
       {
         "tag": "vision",
-        "score": 4.7659
+        "score": 4.7695
       },
       {
         "tag": "words",
-        "score": 4.623
+        "score": 4.5715
       },
       {
         "tag": "thinking",
-        "score": 4.3782
+        "score": 4.382
       },
       {
         "tag": "ignorance",
-        "score": 4.2427
+        "score": 4.2461
       },
       {
         "tag": "philosophy",
-        "score": 4.197
+        "score": 4.1997
       },
       {
         "tag": "depth",
@@ -3468,23 +3476,23 @@
       },
       {
         "tag": "complexity",
-        "score": 3.3623
+        "score": 3.3647
       },
       {
         "tag": "learning",
-        "score": 3.2818
+        "score": 3.2854
       },
       {
         "tag": "why",
-        "score": 3.2163
+        "score": 3.2187
       },
       {
         "tag": "the world",
-        "score": 3.2153
+        "score": 3.2186
       },
       {
         "tag": "perception",
-        "score": 3.166
+        "score": 3.1694
       }
     ],
     "quote_count": 85
@@ -3493,27 +3501,27 @@
     "related": [
       {
         "tag": "stupidity",
-        "score": 5.9214
+        "score": 5.9248
       },
       {
         "tag": "the brain",
-        "score": 5.5139
+        "score": 5.5167
       },
       {
         "tag": "knowledge",
-        "score": 4.1742
+        "score": 4.1776
       },
       {
         "tag": "wisdom",
-        "score": 3.8197
+        "score": 3.8221
       },
       {
         "tag": "information",
-        "score": 3.5635
+        "score": 3.5654
       },
       {
         "tag": "the mind",
-        "score": 3.0024
+        "score": 3.0043
       },
       {
         "tag": "wit",
@@ -3521,35 +3529,35 @@
       },
       {
         "tag": "society",
-        "score": 2.3371
+        "score": 2.3399
       },
       {
         "tag": "experience",
-        "score": 2.2409
+        "score": 2.2428
       },
       {
         "tag": "understanding",
-        "score": 1.9462
+        "score": 1.9486
       },
       {
         "tag": "language",
-        "score": 1.9249
+        "score": 1.9268
       },
       {
         "tag": "perception",
-        "score": 1.9249
+        "score": 1.9268
       },
       {
         "tag": "words",
-        "score": 1.8978
+        "score": 1.8732
       },
       {
         "tag": "individuality",
-        "score": 1.8455
+        "score": 1.8474
       },
       {
         "tag": "learning",
-        "score": 1.702
+        "score": 1.7039
       }
     ],
     "quote_count": 25
@@ -3558,15 +3566,15 @@
     "related": [
       {
         "tag": "the mind",
-        "score": 6.336
+        "score": 6.3388
       },
       {
         "tag": "intelligence",
-        "score": 5.5139
+        "score": 5.5167
       },
       {
         "tag": "thinking",
-        "score": 4.883
+        "score": 4.8858
       },
       {
         "tag": "consciousness",
@@ -3574,19 +3582,19 @@
       },
       {
         "tag": "connections",
-        "score": 3.426
+        "score": 3.4279
       },
       {
         "tag": "perception",
-        "score": 2.4861
+        "score": 2.488
       },
       {
         "tag": "learning",
-        "score": 2.2631
+        "score": 2.265
       },
       {
         "tag": "creativity",
-        "score": 1.7667
+        "score": 1.7544
       }
     ],
     "quote_count": 15
@@ -3595,15 +3603,15 @@
     "related": [
       {
         "tag": "the brain",
-        "score": 6.336
+        "score": 6.3388
       },
       {
         "tag": "thinking",
-        "score": 5.8359
+        "score": 5.839
       },
       {
         "tag": "ideas",
-        "score": 4.5326
+        "score": 4.5354
       },
       {
         "tag": "consciousness",
@@ -3615,7 +3623,7 @@
       },
       {
         "tag": "freedom",
-        "score": 3.6393
+        "score": 3.6412
       },
       {
         "tag": "depth",
@@ -3627,7 +3635,7 @@
       },
       {
         "tag": "money",
-        "score": 3.3632
+        "score": 3.3651
       },
       {
         "tag": "calmness",
@@ -3635,19 +3643,19 @@
       },
       {
         "tag": "intelligence",
-        "score": 3.0024
+        "score": 3.0043
       },
       {
         "tag": "understanding",
-        "score": 2.6543
+        "score": 2.6567
       },
       {
         "tag": "words",
-        "score": 2.4589
+        "score": 2.4344
       },
       {
         "tag": "creativity",
-        "score": 1.7667
+        "score": 1.7544
       }
     ],
     "quote_count": 15
@@ -3681,15 +3689,15 @@
     "related": [
       {
         "tag": "language",
-        "score": 3.6929
+        "score": 3.6948
       },
       {
         "tag": "words",
-        "score": 3.6658
+        "score": 3.6412
       },
       {
         "tag": "understanding",
-        "score": 2.8649
+        "score": 2.8668
       }
     ],
     "quote_count": 5
@@ -3698,23 +3706,23 @@
     "related": [
       {
         "tag": "vision",
-        "score": 10.8494
+        "score": 10.8542
       },
       {
         "tag": "perception",
-        "score": 8.6012
+        "score": 8.6057
       },
       {
         "tag": "looking",
-        "score": 7.3954
+        "score": 7.399
       },
       {
         "tag": "understanding",
-        "score": 5.3787
+        "score": 5.3829
       },
       {
         "tag": "perspective",
-        "score": 4.5238
+        "score": 4.5272
       },
       {
         "tag": "painting",
@@ -3722,7 +3730,7 @@
       },
       {
         "tag": "eyes",
-        "score": 4.0538
+        "score": 4.0557
       },
       {
         "tag": "the senses",
@@ -3730,15 +3738,15 @@
       },
       {
         "tag": "imagination",
-        "score": 3.6717
+        "score": 3.6741
       },
       {
         "tag": "connections",
-        "score": 3.6717
+        "score": 3.6741
       },
       {
         "tag": "the future",
-        "score": 3.6101
+        "score": 3.6129
       },
       {
         "tag": "beauty",
@@ -3754,7 +3762,7 @@
       },
       {
         "tag": "art",
-        "score": 2.6316
+        "score": 2.596
       }
     ],
     "quote_count": 36
@@ -3763,7 +3771,7 @@
     "related": [
       {
         "tag": "humanity",
-        "score": 3.642
+        "score": 3.6448
       },
       {
         "tag": "emotion",
@@ -3771,19 +3779,19 @@
       },
       {
         "tag": "power",
-        "score": 3.0112
+        "score": 3.0131
       },
       {
         "tag": "existence",
-        "score": 1.7581
+        "score": 1.76
       },
       {
         "tag": "society",
-        "score": 1.6401
+        "score": 1.642
       },
       {
         "tag": "life",
-        "score": 1.5522
+        "score": 1.5541
       }
     ],
     "quote_count": 12
@@ -3813,11 +3821,11 @@
     "related": [
       {
         "tag": "decay",
-        "score": 5.9276
+        "score": 5.9304
       },
       {
         "tag": "society",
-        "score": 5.3974
+        "score": 5.4007
       },
       {
         "tag": "culture",
@@ -3837,11 +3845,11 @@
       },
       {
         "tag": "progress",
-        "score": 2.7312
+        "score": 2.7331
       },
       {
         "tag": "humanity",
-        "score": 1.9249
+        "score": 1.9268
       }
     ],
     "quote_count": 10
@@ -3850,23 +3858,23 @@
     "related": [
       {
         "tag": "goodness",
-        "score": 7.5772
+        "score": 7.5803
       },
       {
         "tag": "humanity",
-        "score": 5.2655
+        "score": 5.2693
       },
       {
         "tag": "monsters",
-        "score": 4.962
+        "score": 4.9639
       },
       {
         "tag": "ruin",
-        "score": 4.0312
+        "score": 4.0331
       },
       {
         "tag": "the devil",
-        "score": 4.0312
+        "score": 4.0331
       },
       {
         "tag": "torture",
@@ -3874,27 +3882,27 @@
       },
       {
         "tag": "destruction",
-        "score": 3.0564
+        "score": 3.0583
       },
       {
         "tag": "darkness",
-        "score": 2.8243
+        "score": 2.8262
       },
       {
         "tag": "cities",
-        "score": 2.5897
+        "score": 2.5916
       },
       {
         "tag": "humankind",
-        "score": 2.295
+        "score": 2.2969
       },
       {
         "tag": "death",
-        "score": 1.6175
+        "score": 1.6194
       },
       {
         "tag": "society",
-        "score": 1.0255
+        "score": 1.0274
       }
     ],
     "quote_count": 21
@@ -3903,11 +3911,11 @@
     "related": [
       {
         "tag": "evil",
-        "score": 7.5772
+        "score": 7.5803
       },
       {
         "tag": "action",
-        "score": 4.0848
+        "score": 4.0867
       },
       {
         "tag": "values",
@@ -3923,11 +3931,11 @@
       },
       {
         "tag": "existence",
-        "score": 1.9584
+        "score": 1.9603
       },
       {
         "tag": "humanity",
-        "score": 1.9249
+        "score": 1.9268
       }
     ],
     "quote_count": 10
@@ -3936,63 +3944,63 @@
     "related": [
       {
         "tag": "humankind",
-        "score": 7.7125
+        "score": 7.7175
       },
       {
         "tag": "society",
-        "score": 5.979
+        "score": 5.9846
       },
       {
         "tag": "stupidity",
-        "score": 5.6231
+        "score": 5.6274
       },
       {
         "tag": "evil",
-        "score": 5.2655
+        "score": 5.2693
       },
       {
         "tag": "evolution",
-        "score": 4.5094
+        "score": 4.5122
       },
       {
         "tag": "death",
-        "score": 4.3691
+        "score": 4.3735
       },
       {
         "tag": "war",
-        "score": 4.1782
+        "score": 4.1813
       },
       {
         "tag": "nature",
-        "score": 4.0813
+        "score": 4.0851
       },
       {
         "tag": "earth",
-        "score": 3.9354
+        "score": 3.9382
       },
       {
         "tag": "disaster",
-        "score": 3.6991
+        "score": 3.7015
       },
       {
         "tag": "love",
-        "score": 3.642
+        "score": 3.6448
       },
       {
         "tag": "doom",
-        "score": 3.642
+        "score": 3.6448
       },
       {
         "tag": "ruin",
-        "score": 3.4854
+        "score": 3.4878
       },
       {
         "tag": "technology",
-        "score": 3.4293
+        "score": 3.4335
       },
       {
         "tag": "power",
-        "score": 3.3457
+        "score": 3.3491
       }
     ],
     "quote_count": 100
@@ -4001,19 +4009,19 @@
     "related": [
       {
         "tag": "existence",
-        "score": 6.3886
+        "score": 6.3929
       },
       {
         "tag": "pain",
-        "score": 5.0588
+        "score": 5.0612
       },
       {
         "tag": "hell",
-        "score": 5.0588
+        "score": 5.0612
       },
       {
         "tag": "life",
-        "score": 4.5375
+        "score": 4.5413
       },
       {
         "tag": "torture",
@@ -4021,39 +4029,39 @@
       },
       {
         "tag": "happiness",
-        "score": 3.8197
+        "score": 3.8221
       },
       {
         "tag": "sadness",
-        "score": 3.6929
+        "score": 3.6948
       },
       {
         "tag": "the self",
-        "score": 2.2409
+        "score": 2.2428
       },
       {
         "tag": "the world",
-        "score": 1.9527
+        "score": 1.9546
       },
       {
         "tag": "perception",
-        "score": 1.9249
+        "score": 1.9268
       },
       {
         "tag": "purpose",
-        "score": 1.8713
+        "score": 1.8732
       },
       {
         "tag": "humanity",
-        "score": 1.721
+        "score": 1.7234
       },
       {
         "tag": "death",
-        "score": 1.426
+        "score": 1.4279
       },
       {
         "tag": "time",
-        "score": 1.2793
+        "score": 1.2661
       }
     ],
     "quote_count": 25
@@ -4062,15 +4070,15 @@
     "related": [
       {
         "tag": "suffering",
-        "score": 5.0588
+        "score": 5.0612
       },
       {
         "tag": "existence",
-        "score": 4.154
+        "score": 4.1568
       },
       {
         "tag": "life",
-        "score": 3.8523
+        "score": 3.8551
       },
       {
         "tag": "torture",
@@ -4082,7 +4090,7 @@
       },
       {
         "tag": "happiness",
-        "score": 3.704
+        "score": 3.7059
       },
       {
         "tag": "emotion",
@@ -4099,7 +4107,7 @@
     "related": [
       {
         "tag": "rules",
-        "score": 4.4766
+        "score": 4.4785
       },
       {
         "tag": "government",
@@ -4115,7 +4123,7 @@
       },
       {
         "tag": "power",
-        "score": 3.6033
+        "score": 3.6052
       },
       {
         "tag": "order",
@@ -4132,7 +4140,7 @@
       },
       {
         "tag": "individuality",
-        "score": 3.8586
+        "score": 3.8605
       },
       {
         "tag": "the self",
@@ -4149,7 +4157,7 @@
     "related": [
       {
         "tag": "failure",
-        "score": 4.8463
+        "score": 4.8482
       },
       {
         "tag": "ambition",
@@ -4165,11 +4173,11 @@
       },
       {
         "tag": "time",
-        "score": 2.6776
+        "score": 2.6643
       },
       {
         "tag": "life",
-        "score": 2.1443
+        "score": 2.1462
       }
     ],
     "quote_count": 7
@@ -4178,7 +4186,7 @@
     "related": [
       {
         "tag": "capitalism",
-        "score": 9.7034
+        "score": 9.7075
       },
       {
         "tag": "economics",
@@ -4186,7 +4194,7 @@
       },
       {
         "tag": "invention",
-        "score": 3.8087
+        "score": 3.8106
       },
       {
         "tag": "success",
@@ -4198,15 +4206,15 @@
       },
       {
         "tag": "the mind",
-        "score": 3.3632
+        "score": 3.3651
       },
       {
         "tag": "society",
-        "score": 1.1948
+        "score": 1.1967
       },
       {
         "tag": "life",
-        "score": 1.1069
+        "score": 1.1088
       }
     ],
     "quote_count": 18
@@ -4215,11 +4223,11 @@
     "related": [
       {
         "tag": "simplicity",
-        "score": 4.558
+        "score": 4.4132
       },
       {
         "tag": "design",
-        "score": 4.2568
+        "score": 4.2595
       },
       {
         "tag": "problems",
@@ -4227,23 +4235,23 @@
       },
       {
         "tag": "creativity",
-        "score": 1.9238
+        "score": 1.9116
       },
       {
         "tag": "knowledge",
-        "score": 1.8682
+        "score": 1.8701
       },
       {
         "tag": "understanding",
-        "score": 1.8153
+        "score": 1.8172
       },
       {
         "tag": "society",
-        "score": 1.5522
+        "score": 1.5541
       },
       {
         "tag": "life",
-        "score": 1.4643
+        "score": 1.4662
       }
     ],
     "quote_count": 13
@@ -4264,7 +4272,7 @@
       },
       {
         "tag": "design",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "understanding",
@@ -4277,23 +4285,23 @@
     "related": [
       {
         "tag": "education",
-        "score": 8.4985
+        "score": 8.5027
       },
       {
         "tag": "knowledge",
-        "score": 8.4228
+        "score": 8.4282
       },
       {
         "tag": "mistakes",
-        "score": 4.6612
+        "score": 4.664
       },
       {
         "tag": "science",
-        "score": 4.5668
+        "score": 4.5699
       },
       {
         "tag": "experience",
-        "score": 4.0908
+        "score": 4.0939
       },
       {
         "tag": "improvement",
@@ -4301,7 +4309,7 @@
       },
       {
         "tag": "culture",
-        "score": 3.743
+        "score": 3.7458
       },
       {
         "tag": "failure",
@@ -4309,31 +4317,31 @@
       },
       {
         "tag": "curiosity",
-        "score": 3.3283
+        "score": 3.3307
       },
       {
         "tag": "books",
-        "score": 3.2865
+        "score": 3.2896
       },
       {
         "tag": "understanding",
-        "score": 3.2818
+        "score": 3.2854
       },
       {
         "tag": "wonder",
-        "score": 3.1651
+        "score": 3.1675
       },
       {
         "tag": "ignorance",
-        "score": 2.8253
+        "score": 2.8277
       },
       {
         "tag": "the brain",
-        "score": 2.2631
+        "score": 2.265
       },
       {
         "tag": "design",
-        "score": 2.1216
+        "score": 2.1243
       }
     ],
     "quote_count": 49
@@ -4342,15 +4350,15 @@
     "related": [
       {
         "tag": "design",
-        "score": 6.0086
+        "score": 6.0117
       },
       {
         "tag": "thinking",
-        "score": 5.8946
+        "score": 5.8974
       },
       {
         "tag": "creativity",
-        "score": 4.7152
+        "score": 4.6972
       },
       {
         "tag": "problems",
@@ -4358,7 +4366,7 @@
       },
       {
         "tag": "ideas",
-        "score": 3.0231
+        "score": 3.025
       }
     ],
     "quote_count": 8
@@ -4367,32 +4375,32 @@
     "related": [
       {
         "tag": "art",
-        "score": 7.7401
+        "score": 8.3193
       },
       {
         "tag": "attitude",
-        "score": 4.962
+        "score": 4.8482
       },
       {
         "tag": "vision",
-        "score": 3.6084
+        "score": 3.4945
       },
       {
         "tag": "creativity",
-        "score": 2.3278
+        "score": 3.3378
       }
     ],
-    "quote_count": 9
+    "quote_count": 10
   },
   "faith": {
     "related": [
       {
         "tag": "belief",
-        "score": 9.422
+        "score": 9.4251
       },
       {
         "tag": "religion",
-        "score": 4.8463
+        "score": 4.8482
       },
       {
         "tag": "spirit",
@@ -4413,39 +4421,39 @@
     "related": [
       {
         "tag": "decay",
-        "score": 6.6153
+        "score": 6.6195
       },
       {
         "tag": "life",
-        "score": 6.263
+        "score": 6.2683
       },
       {
         "tag": "dying",
-        "score": 6.1536
+        "score": 6.1564
       },
       {
         "tag": "ageing",
-        "score": 5.6572
+        "score": 5.6606
       },
       {
         "tag": "doom",
-        "score": 5.2822
+        "score": 5.2853
       },
       {
         "tag": "existence",
-        "score": 4.4472
+        "score": 4.4516
       },
       {
         "tag": "humanity",
-        "score": 4.3691
+        "score": 4.3735
       },
       {
         "tag": "destruction",
-        "score": 3.825
+        "score": 3.8278
       },
       {
         "tag": "history",
-        "score": 3.798
+        "score": 3.8014
       },
       {
         "tag": "chaos",
@@ -4453,7 +4461,7 @@
       },
       {
         "tag": "entropy",
-        "score": 3.439
+        "score": 3.4409
       },
       {
         "tag": "heaven",
@@ -4469,7 +4477,7 @@
       },
       {
         "tag": "disaster",
-        "score": 2.9936
+        "score": 2.9955
       }
     ],
     "quote_count": 63
@@ -4478,15 +4486,15 @@
     "related": [
       {
         "tag": "faith",
-        "score": 9.422
+        "score": 9.4251
       },
       {
         "tag": "religion",
-        "score": 6.4471
+        "score": 6.4499
       },
       {
         "tag": "god",
-        "score": 3.8087
+        "score": 3.8106
       },
       {
         "tag": "certainty",
@@ -4494,11 +4502,11 @@
       },
       {
         "tag": "technology",
-        "score": 1.8871
+        "score": 1.8891
       },
       {
         "tag": "society",
-        "score": 1.3951
+        "score": 1.397
       }
     ],
     "quote_count": 15
@@ -4507,63 +4515,63 @@
     "related": [
       {
         "tag": "life",
-        "score": 10.2474
+        "score": 10.2543
       },
       {
         "tag": "suffering",
-        "score": 6.3886
+        "score": 6.3929
       },
       {
         "tag": "purpose",
-        "score": 5.487
+        "score": 5.4915
       },
       {
         "tag": "the world",
-        "score": 5.2837
+        "score": 5.288
       },
       {
         "tag": "death",
-        "score": 4.4472
+        "score": 4.4516
       },
       {
         "tag": "pain",
-        "score": 4.154
+        "score": 4.1568
       },
       {
         "tag": "pessimism",
-        "score": 3.9844
+        "score": 3.9872
       },
       {
         "tag": "meaning",
-        "score": 3.9844
+        "score": 3.9872
       },
       {
         "tag": "doom",
-        "score": 3.691
+        "score": 3.6938
       },
       {
         "tag": "darkness",
-        "score": 3.5064
+        "score": 3.5095
       },
       {
         "tag": "the self",
-        "score": 3.4688
+        "score": 3.4722
       },
       {
         "tag": "ageing",
-        "score": 3.3319
+        "score": 3.3347
       },
       {
         "tag": "hell",
-        "score": 3.1793
+        "score": 3.1817
       },
       {
         "tag": "dreams",
-        "score": 3.0332
+        "score": 3.0356
       },
       {
         "tag": "humanity",
-        "score": 2.6128
+        "score": 2.617
       }
     ],
     "quote_count": 97
@@ -4572,15 +4580,15 @@
     "related": [
       {
         "tag": "heaven",
-        "score": 5.3317
+        "score": 5.3336
       },
       {
         "tag": "suffering",
-        "score": 5.0588
+        "score": 5.0612
       },
       {
         "tag": "darkness",
-        "score": 3.7551
+        "score": 3.757
       },
       {
         "tag": "monsters",
@@ -4588,15 +4596,15 @@
       },
       {
         "tag": "humankind",
-        "score": 3.2257
+        "score": 3.2277
       },
       {
         "tag": "existence",
-        "score": 3.1793
+        "score": 3.1817
       },
       {
         "tag": "life",
-        "score": 1.8682
+        "score": 1.8701
       }
     ],
     "quote_count": 9
@@ -4605,7 +4613,7 @@
     "related": [
       {
         "tag": "evil",
-        "score": 4.0312
+        "score": 4.0331
       },
       {
         "tag": "monsters",
@@ -4613,11 +4621,11 @@
       },
       {
         "tag": "humankind",
-        "score": 3.5018
+        "score": 3.5037
       },
       {
         "tag": "humanity",
-        "score": 2.3167
+        "score": 2.3186
       }
     ],
     "quote_count": 7
@@ -4626,63 +4634,63 @@
     "related": [
       {
         "tag": "humanity",
-        "score": 7.7125
+        "score": 7.7175
       },
       {
         "tag": "stupidity",
-        "score": 5.3231
+        "score": 5.3265
       },
       {
         "tag": "society",
-        "score": 4.5026
+        "score": 4.5066
       },
       {
         "tag": "pessimism",
-        "score": 4.4865
+        "score": 4.4889
       },
       {
         "tag": "disaster",
-        "score": 3.6712
+        "score": 3.6731
       },
       {
         "tag": "the devil",
-        "score": 3.5018
+        "score": 3.5037
       },
       {
         "tag": "hell",
-        "score": 3.2257
+        "score": 3.2277
       },
       {
         "tag": "god",
-        "score": 2.9097
+        "score": 2.9116
       },
       {
         "tag": "religion",
-        "score": 2.7404
+        "score": 2.7423
       },
       {
         "tag": "rebellion",
-        "score": 2.6646
+        "score": 2.6665
       },
       {
         "tag": "destruction",
-        "score": 2.5271
+        "score": 2.529
       },
       {
         "tag": "individuality",
-        "score": 2.4646
+        "score": 2.467
       },
       {
         "tag": "creativity",
-        "score": 2.3867
+        "score": 2.3687
       },
       {
         "tag": "evil",
-        "score": 2.295
+        "score": 2.2969
       },
       {
         "tag": "america",
-        "score": 2.295
+        "score": 2.2969
       }
     ],
     "quote_count": 34
@@ -4691,19 +4699,19 @@
     "related": [
       {
         "tag": "society",
-        "score": 4.6431
+        "score": 4.6462
       },
       {
         "tag": "humankind",
-        "score": 4.4865
+        "score": 4.4889
       },
       {
         "tag": "existence",
-        "score": 3.9844
+        "score": 3.9872
       },
       {
         "tag": "life",
-        "score": 2.7734
+        "score": 2.7758
       }
     ],
     "quote_count": 10
@@ -4712,47 +4720,47 @@
     "related": [
       {
         "tag": "intelligence",
-        "score": 5.9214
+        "score": 5.9248
       },
       {
         "tag": "humanity",
-        "score": 5.6231
+        "score": 5.6274
       },
       {
         "tag": "humankind",
-        "score": 5.3231
+        "score": 5.3265
       },
       {
         "tag": "society",
-        "score": 4.5713
+        "score": 4.5753
       },
       {
         "tag": "america",
-        "score": 4.5256
+        "score": 4.5284
       },
       {
         "tag": "opinion",
-        "score": 3.3879
+        "score": 3.3898
       },
       {
         "tag": "ignorance",
-        "score": 3.3732
+        "score": 3.3757
       },
       {
         "tag": "understanding",
-        "score": 2.9332
+        "score": 2.9363
       },
       {
         "tag": "the self",
-        "score": 1.936
+        "score": 1.9379
       },
       {
         "tag": "thinking",
-        "score": 1.7056
+        "score": 1.7075
       },
       {
         "tag": "knowledge",
-        "score": 0.8451
+        "score": 0.847
       }
     ],
     "quote_count": 33
@@ -4782,47 +4790,47 @@
     "related": [
       {
         "tag": "ideas",
-        "score": 4.3311
+        "score": 4.3339
       },
       {
         "tag": "creativity",
-        "score": 4.2986
+        "score": 4.2786
       },
       {
         "tag": "childhood",
-        "score": 4.1166
+        "score": 4.1185
       },
       {
         "tag": "dreams",
         "score": 4.0
       },
       {
-        "tag": "the new",
-        "score": 3.8715
-      },
-      {
         "tag": "play",
         "score": 3.8
       },
       {
+        "tag": "the new",
+        "score": 3.7687
+      },
+      {
         "tag": "reality",
-        "score": 3.7107
+        "score": 3.7131
       },
       {
         "tag": "seeing",
-        "score": 3.6717
+        "score": 3.6741
       },
       {
         "tag": "thinking",
-        "score": 2.4342
+        "score": 2.4361
       },
       {
         "tag": "humanity",
-        "score": 1.3421
+        "score": 1.344
       },
       {
         "tag": "life",
-        "score": 1.1697
+        "score": 1.1716
       }
     ],
     "quote_count": 17
@@ -4831,15 +4839,15 @@
     "related": [
       {
         "tag": "making",
-        "score": 4.688
+        "score": 4.6904
       },
       {
         "tag": "utopia",
-        "score": 4.4766
+        "score": 4.4785
       },
       {
         "tag": "goodness",
-        "score": 4.0848
+        "score": 4.0867
       },
       {
         "tag": "movement",
@@ -4847,27 +4855,27 @@
       },
       {
         "tag": "control",
-        "score": 3.0782
+        "score": 3.0801
       },
       {
         "tag": "reality",
-        "score": 2.7085
+        "score": 2.7104
       },
       {
         "tag": "words",
-        "score": 2.5347
+        "score": 2.5102
       },
       {
         "tag": "design",
-        "score": 2.0629
+        "score": 2.0648
       },
       {
         "tag": "creativity",
-        "score": 1.8424
+        "score": 1.8302
       },
       {
         "tag": "existence",
-        "score": 1.5888
+        "score": 1.5907
       }
     ],
     "quote_count": 14
@@ -4876,19 +4884,19 @@
     "related": [
       {
         "tag": "nighttime",
-        "score": 9.9575
+        "score": 9.9611
       },
       {
         "tag": "monsters",
-        "score": 4.962
+        "score": 4.9639
       },
       {
         "tag": "wandering",
-        "score": 4.0312
+        "score": 4.0331
       },
       {
         "tag": "vision",
-        "score": 3.9408
+        "score": 3.9432
       },
       {
         "tag": "doom",
@@ -4896,15 +4904,15 @@
       },
       {
         "tag": "hell",
-        "score": 3.7551
+        "score": 3.757
       },
       {
         "tag": "paths",
-        "score": 3.7551
+        "score": 3.757
       },
       {
         "tag": "existence",
-        "score": 3.5064
+        "score": 3.5095
       },
       {
         "tag": "destruction",
@@ -4912,27 +4920,27 @@
       },
       {
         "tag": "direction",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "evil",
-        "score": 2.8243
+        "score": 2.8262
       },
       {
         "tag": "the future",
-        "score": 2.295
+        "score": 2.2969
       },
       {
         "tag": "seeing",
-        "score": 2.2322
+        "score": 2.2341
       },
       {
         "tag": "life",
-        "score": 1.745
+        "score": 1.7475
       },
       {
         "tag": "death",
-        "score": 1.6175
+        "score": 1.6194
       }
     ],
     "quote_count": 21
@@ -4941,23 +4949,23 @@
     "related": [
       {
         "tag": "weakness",
-        "score": 5.7771
+        "score": 5.779
       },
       {
         "tag": "war",
-        "score": 5.7165
+        "score": 5.7189
       },
       {
         "tag": "america",
-        "score": 5.1544
+        "score": 5.1568
       },
       {
         "tag": "acceptance",
-        "score": 4.6996
+        "score": 4.7015
       },
       {
         "tag": "power",
-        "score": 4.6145
+        "score": 4.6169
       },
       {
         "tag": "torture",
@@ -4977,7 +4985,7 @@
       },
       {
         "tag": "humanity",
-        "score": 2.991
+        "score": 2.9934
       }
     ],
     "quote_count": 10
@@ -4986,15 +4994,15 @@
     "related": [
       {
         "tag": "learning",
-        "score": 8.4985
+        "score": 8.5027
       },
       {
         "tag": "ignorance",
-        "score": 6.4635
+        "score": 6.4666
       },
       {
         "tag": "knowledge",
-        "score": 4.2079
+        "score": 4.211
       },
       {
         "tag": "childhood",
@@ -5002,19 +5010,19 @@
       },
       {
         "tag": "museums",
-        "score": 3.5018
+        "score": 3.5037
       },
       {
         "tag": "curiosity",
-        "score": 3.3551
+        "score": 3.357
       },
       {
         "tag": "wonder",
-        "score": 3.2257
+        "score": 3.2277
       },
       {
         "tag": "society",
-        "score": 1.2576
+        "score": 1.2595
       }
     ],
     "quote_count": 17
@@ -5023,7 +5031,7 @@
     "related": [
       {
         "tag": "doubt",
-        "score": 3.8087
+        "score": 3.8106
       },
       {
         "tag": "comfort",
@@ -5035,23 +5043,23 @@
       },
       {
         "tag": "happiness",
-        "score": 3.3879
+        "score": 3.3898
       },
       {
         "tag": "truth",
-        "score": 2.1009
+        "score": 2.1028
       },
       {
         "tag": "time",
-        "score": 2.0855
+        "score": 2.0723
       },
       {
         "tag": "creativity",
-        "score": 2.0118
+        "score": 1.9995
       },
       {
         "tag": "life",
-        "score": 1.5522
+        "score": 1.5541
       }
     ],
     "quote_count": 12
@@ -5064,7 +5072,7 @@
       },
       {
         "tag": "seeing",
-        "score": 4.0538
+        "score": 4.0557
       },
       {
         "tag": "vision",
@@ -5072,7 +5080,7 @@
       },
       {
         "tag": "perception",
-        "score": 3.9381
+        "score": 3.94
       },
       {
         "tag": "wonder",
@@ -5080,7 +5088,7 @@
       },
       {
         "tag": "life",
-        "score": 2.759
+        "score": 2.7609
       }
     ],
     "quote_count": 4
@@ -5089,11 +5097,11 @@
     "related": [
       {
         "tag": "evil",
-        "score": 4.962
+        "score": 4.9639
       },
       {
         "tag": "darkness",
-        "score": 4.962
+        "score": 4.9639
       },
       {
         "tag": "fear",
@@ -5118,11 +5126,11 @@
     "related": [
       {
         "tag": "walking",
-        "score": 6.3853
+        "score": 6.3887
       },
       {
         "tag": "architecture",
-        "score": 3.9659
+        "score": 3.9678
       },
       {
         "tag": "civilisation",
@@ -5130,51 +5138,51 @@
       },
       {
         "tag": "wandering",
-        "score": 3.7965
+        "score": 3.7984
       },
       {
         "tag": "decay",
-        "score": 3.3824
+        "score": 3.3848
       },
       {
         "tag": "beauty",
-        "score": 3.2044
+        "score": 3.2063
       },
       {
         "tag": "language",
-        "score": 2.9366
+        "score": 2.939
       },
       {
         "tag": "looking",
-        "score": 2.8884
+        "score": 2.8903
       },
       {
         "tag": "evil",
-        "score": 2.5897
+        "score": 2.5916
       },
       {
         "tag": "vision",
-        "score": 2.443
+        "score": 2.4449
       },
       {
         "tag": "reality",
-        "score": 2.0285
+        "score": 2.0304
       },
       {
         "tag": "seeing",
-        "score": 1.9976
+        "score": 1.9995
       },
       {
         "tag": "nature",
-        "score": 1.9976
+        "score": 1.9995
       },
       {
         "tag": "words",
-        "score": 1.8547
+        "score": 1.8302
       },
       {
         "tag": "design",
-        "score": 1.3829
+        "score": 1.3848
       }
     ],
     "quote_count": 26
@@ -5183,35 +5191,35 @@
     "related": [
       {
         "tag": "the unknown",
-        "score": 5.0191
+        "score": 5.0218
       },
       {
         "tag": "wonder",
-        "score": 4.9271
+        "score": 4.9299
       },
       {
         "tag": "adventure",
-        "score": 4.66
+        "score": 4.6624
       },
       {
         "tag": "life",
-        "score": 4.6065
+        "score": 4.6105
       },
       {
         "tag": "learning",
-        "score": 4.0908
+        "score": 4.0939
       },
       {
         "tag": "knowledge",
-        "score": 3.8195
+        "score": 3.8229
       },
       {
         "tag": "travel",
-        "score": 3.4926
+        "score": 3.4945
       },
       {
         "tag": "failure",
-        "score": 3.2475
+        "score": 3.2494
       },
       {
         "tag": "the senses",
@@ -5219,27 +5227,27 @@
       },
       {
         "tag": "mistakes",
-        "score": 2.9593
+        "score": 2.9612
       },
       {
         "tag": "discovery",
-        "score": 2.9593
+        "score": 2.9612
       },
       {
         "tag": "design",
-        "score": 2.911
+        "score": 2.9138
       },
       {
         "tag": "curiosity",
-        "score": 2.7312
+        "score": 2.7331
       },
       {
         "tag": "intelligence",
-        "score": 2.2409
+        "score": 2.2428
       },
       {
         "tag": "storytelling",
-        "score": 1.9698
+        "score": 1.9717
       }
     ],
     "quote_count": 30
@@ -5248,23 +5256,23 @@
     "related": [
       {
         "tag": "bureaucracy",
-        "score": 7.9218
+        "score": 7.9246
       },
       {
         "tag": "control",
-        "score": 5.873
+        "score": 5.8758
       },
       {
         "tag": "power",
-        "score": 5.5268
+        "score": 5.5296
       },
       {
         "tag": "rebellion",
-        "score": 5.3681
+        "score": 5.3705
       },
       {
         "tag": "anarchy",
-        "score": 4.8153
+        "score": 4.8172
       },
       {
         "tag": "politics",
@@ -5276,15 +5284,15 @@
       },
       {
         "tag": "order",
-        "score": 3.4926
+        "score": 3.4945
       },
       {
         "tag": "capitalism",
-        "score": 3.123
+        "score": 3.1249
       },
       {
         "tag": "society",
-        "score": 2.6316
+        "score": 2.634
       }
     ],
     "quote_count": 12
@@ -5293,19 +5301,19 @@
     "related": [
       {
         "tag": "discovery",
-        "score": 5.4508
+        "score": 5.4536
       },
       {
         "tag": "perception",
-        "score": 4.4544
+        "score": 4.4575
       },
       {
         "tag": "individuality",
-        "score": 4.3248
+        "score": 4.3279
       },
       {
         "tag": "looking",
-        "score": 4.0084
+        "score": 4.0108
       },
       {
         "tag": "spirit",
@@ -5317,7 +5325,7 @@
       },
       {
         "tag": "existence",
-        "score": 3.4688
+        "score": 3.4722
       },
       {
         "tag": "attitude",
@@ -5325,31 +5333,31 @@
       },
       {
         "tag": "power",
-        "score": 3.0916
+        "score": 3.094
       },
       {
         "tag": "thinking",
-        "score": 2.8464
+        "score": 2.8488
       },
       {
         "tag": "falsehood",
-        "score": 2.5424
+        "score": 2.5443
       },
       {
         "tag": "understanding",
-        "score": 2.429
+        "score": 2.4318
       },
       {
         "tag": "suffering",
-        "score": 2.2409
+        "score": 2.2428
       },
       {
         "tag": "humanity",
-        "score": 2.1675
+        "score": 2.1703
       },
       {
         "tag": "work",
-        "score": 2.0779
+        "score": 2.0798
       }
     ],
     "quote_count": 30
@@ -5358,23 +5366,23 @@
     "related": [
       {
         "tag": "the past",
-        "score": 8.9936
+        "score": 8.9979
       },
       {
         "tag": "the present",
-        "score": 6.9027
+        "score": 6.9058
       },
       {
         "tag": "technology",
-        "score": 5.5341
+        "score": 5.5381
       },
       {
         "tag": "change",
-        "score": 4.7811
+        "score": 4.7849
       },
       {
         "tag": "time",
-        "score": 4.3868
+        "score": 4.3617
       },
       {
         "tag": "prediction",
@@ -5382,39 +5390,39 @@
       },
       {
         "tag": "seeing",
-        "score": 3.6101
+        "score": 3.6129
       },
       {
         "tag": "paths",
-        "score": 3.2257
+        "score": 3.2277
       },
       {
         "tag": "progress",
-        "score": 3.1472
+        "score": 3.15
       },
       {
         "tag": "memory",
-        "score": 2.7499
+        "score": 2.7523
       },
       {
         "tag": "direction",
-        "score": 2.4643
+        "score": 2.4662
       },
       {
         "tag": "darkness",
-        "score": 2.295
+        "score": 2.2969
       },
       {
         "tag": "science",
-        "score": 2.195
+        "score": 2.1969
       },
       {
         "tag": "humankind",
-        "score": 1.7657
+        "score": 1.7676
       },
       {
         "tag": "reality",
-        "score": 1.7339
+        "score": 1.7358
       }
     ],
     "quote_count": 34
@@ -5423,7 +5431,7 @@
     "related": [
       {
         "tag": "life",
-        "score": 3.075
+        "score": 3.0769
       }
     ],
     "quote_count": 3
@@ -5432,11 +5440,11 @@
     "related": [
       {
         "tag": "decay",
-        "score": 6.6722
+        "score": 6.6753
       },
       {
         "tag": "death",
-        "score": 5.2822
+        "score": 5.2853
       },
       {
         "tag": "disaster",
@@ -5448,11 +5456,11 @@
       },
       {
         "tag": "existence",
-        "score": 3.691
+        "score": 3.6938
       },
       {
         "tag": "humanity",
-        "score": 3.642
+        "score": 3.6448
       },
       {
         "tag": "entropy",
@@ -5460,11 +5468,11 @@
       },
       {
         "tag": "the world",
-        "score": 2.759
+        "score": 2.7609
       },
       {
         "tag": "life",
-        "score": 2.5207
+        "score": 2.5231
       }
     ],
     "quote_count": 12
@@ -5477,7 +5485,7 @@
       },
       {
         "tag": "suffering",
-        "score": 3.6929
+        "score": 3.6948
       },
       {
         "tag": "emotion",
@@ -5489,7 +5497,7 @@
       },
       {
         "tag": "life",
-        "score": 1.9976
+        "score": 1.9995
       }
     ],
     "quote_count": 8
@@ -5498,35 +5506,35 @@
     "related": [
       {
         "tag": "education",
-        "score": 6.4635
+        "score": 6.4666
       },
       {
         "tag": "knowledge",
-        "score": 6.0649
+        "score": 6.0689
       },
       {
         "tag": "understanding",
-        "score": 4.2427
+        "score": 4.2461
       },
       {
         "tag": "stupidity",
-        "score": 3.3732
+        "score": 3.3757
       },
       {
         "tag": "learning",
-        "score": 2.8253
+        "score": 2.8277
       },
       {
         "tag": "the world",
-        "score": 2.0443
+        "score": 2.0462
       },
       {
         "tag": "existence",
-        "score": 1.0436
+        "score": 1.0455
       },
       {
         "tag": "humanity",
-        "score": 1.0101
+        "score": 1.012
       }
     ],
     "quote_count": 23
@@ -5535,11 +5543,11 @@
     "related": [
       {
         "tag": "reality",
-        "score": 6.662
+        "score": 6.6651
       },
       {
         "tag": "ageing",
-        "score": 4.009
+        "score": 4.0109
       },
       {
         "tag": "imagination",
@@ -5559,7 +5567,7 @@
       },
       {
         "tag": "existence",
-        "score": 3.0332
+        "score": 3.0356
       }
     ],
     "quote_count": 10
@@ -5584,7 +5592,7 @@
       },
       {
         "tag": "understanding",
-        "score": 3.3623
+        "score": 3.3647
       },
       {
         "tag": "science",
@@ -5592,7 +5600,7 @@
       },
       {
         "tag": "knowledge",
-        "score": 2.2721
+        "score": 2.274
       }
     ],
     "quote_count": 9
@@ -5601,35 +5609,35 @@
     "related": [
       {
         "tag": "failure",
-        "score": 5.8192
+        "score": 5.8216
       },
       {
         "tag": "learning",
-        "score": 4.6612
+        "score": 4.664
       },
       {
         "tag": "design",
-        "score": 3.2678
+        "score": 3.2702
       },
       {
         "tag": "work",
-        "score": 2.9965
+        "score": 2.9984
       },
       {
         "tag": "creativity",
-        "score": 2.9896
+        "score": 2.9741
       },
       {
         "tag": "experience",
-        "score": 2.9593
+        "score": 2.9612
       },
       {
         "tag": "knowledge",
-        "score": 2.9194
+        "score": 2.9218
       },
       {
         "tag": "life",
-        "score": 1.4643
+        "score": 1.4662
       }
     ],
     "quote_count": 13
@@ -5638,19 +5646,19 @@
     "related": [
       {
         "tag": "society",
-        "score": 4.0403
+        "score": 4.0434
       },
       {
         "tag": "the world",
-        "score": 2.5897
+        "score": 2.5916
       },
       {
         "tag": "existence",
-        "score": 2.5668
+        "score": 2.5692
       },
       {
         "tag": "technology",
-        "score": 1.9629
+        "score": 1.9648
       }
     ],
     "quote_count": 14
@@ -5675,11 +5683,11 @@
       },
       {
         "tag": "perception",
-        "score": 3.1766
+        "score": 3.1785
       },
       {
         "tag": "change",
-        "score": 2.4571
+        "score": 2.4591
       }
     ],
     "quote_count": 8
@@ -5713,15 +5721,15 @@
     "related": [
       {
         "tag": "god",
-        "score": 6.8062
+        "score": 6.809
       },
       {
         "tag": "belief",
-        "score": 6.4471
+        "score": 6.4499
       },
       {
         "tag": "faith",
-        "score": 4.8463
+        "score": 4.8482
       },
       {
         "tag": "heaven",
@@ -5733,11 +5741,11 @@
       },
       {
         "tag": "humankind",
-        "score": 2.7404
+        "score": 2.7423
       },
       {
         "tag": "humanity",
-        "score": 2.5246
+        "score": 2.527
       }
     ],
     "quote_count": 14
@@ -5746,7 +5754,7 @@
     "related": [
       {
         "tag": "perspective",
-        "score": 5.3078
+        "score": 5.3102
       }
     ],
     "quote_count": 4
@@ -5755,27 +5763,27 @@
     "related": [
       {
         "tag": "control",
-        "score": 8.0843
+        "score": 8.0883
       },
       {
         "tag": "authority",
-        "score": 6.6424
+        "score": 6.6452
       },
       {
         "tag": "government",
-        "score": 5.5268
+        "score": 5.5296
       },
       {
         "tag": "politics",
-        "score": 5.3226
+        "score": 5.325
       },
       {
         "tag": "rebellion",
-        "score": 5.1677
+        "score": 5.1705
       },
       {
         "tag": "violence",
-        "score": 4.6145
+        "score": 4.6169
       },
       {
         "tag": "revolution",
@@ -5783,27 +5791,27 @@
       },
       {
         "tag": "history",
-        "score": 3.63
+        "score": 3.6328
       },
       {
         "tag": "laws",
-        "score": 3.6033
+        "score": 3.6052
       },
       {
         "tag": "humanity",
-        "score": 3.3457
+        "score": 3.3491
       },
       {
         "tag": "society",
-        "score": 3.196
+        "score": 3.1994
       },
       {
         "tag": "the self",
-        "score": 3.0916
+        "score": 3.094
       },
       {
         "tag": "love",
-        "score": 3.0112
+        "score": 3.0131
       },
       {
         "tag": "ownership",
@@ -5811,7 +5819,7 @@
       },
       {
         "tag": "rules",
-        "score": 2.8419
+        "score": 2.8438
       }
     ],
     "quote_count": 31
@@ -5820,11 +5828,11 @@
     "related": [
       {
         "tag": "values",
-        "score": 4.8153
+        "score": 4.8172
       },
       {
         "tag": "violence",
-        "score": 4.6996
+        "score": 4.7015
       },
       {
         "tag": "calmness",
@@ -5836,7 +5844,7 @@
       },
       {
         "tag": "change",
-        "score": 3.6626
+        "score": 3.665
       },
       {
         "tag": "gratitude",
@@ -5853,11 +5861,11 @@
     "related": [
       {
         "tag": "power",
-        "score": 6.6424
+        "score": 6.6452
       },
       {
         "tag": "control",
-        "score": 4.009
+        "score": 4.0109
       },
       {
         "tag": "laws",
@@ -5878,7 +5886,7 @@
     "related": [
       {
         "tag": "order",
-        "score": 6.3722
+        "score": 6.375
       },
       {
         "tag": "entropy",
@@ -5906,11 +5914,11 @@
       },
       {
         "tag": "memory",
-        "score": 2.9735
+        "score": 2.9754
       },
       {
         "tag": "humanity",
-        "score": 1.8202
+        "score": 1.8221
       }
     ],
     "quote_count": 11
@@ -5919,7 +5927,7 @@
     "related": [
       {
         "tag": "artists",
-        "score": 4.962
+        "score": 4.8482
       },
       {
         "tag": "perspective",
@@ -5939,7 +5947,7 @@
       },
       {
         "tag": "humanity",
-        "score": 2.3167
+        "score": 2.3186
       }
     ],
     "quote_count": 7
@@ -5948,7 +5956,7 @@
     "related": [
       {
         "tag": "perspective",
-        "score": 5.5096
+        "score": 5.5124
       },
       {
         "tag": "attitude",
@@ -5956,19 +5964,19 @@
       },
       {
         "tag": "stupidity",
-        "score": 3.3879
+        "score": 3.3898
       },
       {
         "tag": "truth",
-        "score": 2.5463
+        "score": 2.5482
       },
       {
         "tag": "understanding",
-        "score": 2.3486
+        "score": 2.3505
       },
       {
         "tag": "humanity",
-        "score": 2.17
+        "score": 2.1719
       }
     ],
     "quote_count": 8
@@ -5993,19 +6001,19 @@
       },
       {
         "tag": "language",
-        "score": 3.4926
+        "score": 3.4945
       },
       {
         "tag": "individuality",
-        "score": 3.4132
+        "score": 3.4151
       },
       {
         "tag": "design",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "creativity",
-        "score": 2.7732
+        "score": 2.7609
       }
     ],
     "quote_count": 6
@@ -6014,27 +6022,27 @@
     "related": [
       {
         "tag": "wandering",
-        "score": 8.9387
+        "score": 8.942
       },
       {
         "tag": "cities",
-        "score": 6.3853
+        "score": 6.3887
       },
       {
         "tag": "ideas",
-        "score": 5.2752
+        "score": 5.2785
       },
       {
         "tag": "thinking",
-        "score": 4.9207
+        "score": 4.9238
       },
       {
         "tag": "discovery",
-        "score": 4.549
+        "score": 4.5514
       },
       {
         "tag": "serendipity",
-        "score": 4.009
+        "score": 4.0109
       },
       {
         "tag": "movement",
@@ -6046,7 +6054,7 @@
       },
       {
         "tag": "adventure",
-        "score": 3.4478
+        "score": 3.4497
       },
       {
         "tag": "the sea",
@@ -6058,11 +6066,11 @@
       },
       {
         "tag": "the world",
-        "score": 1.9527
+        "score": 1.9546
       },
       {
         "tag": "existence",
-        "score": 0.952
+        "score": 0.9539
       }
     ],
     "quote_count": 25
@@ -6071,19 +6079,19 @@
     "related": [
       {
         "tag": "walking",
-        "score": 8.9387
+        "score": 8.942
       },
       {
         "tag": "discovery",
-        "score": 6.3137
+        "score": 6.3161
       },
       {
         "tag": "paths",
-        "score": 4.962
+        "score": 4.9639
       },
       {
         "tag": "darkness",
-        "score": 4.0312
+        "score": 4.0331
       },
       {
         "tag": "movement",
@@ -6095,11 +6103,11 @@
       },
       {
         "tag": "cities",
-        "score": 3.7965
+        "score": 3.7984
       },
       {
         "tag": "life",
-        "score": 2.1443
+        "score": 2.1462
       }
     ],
     "quote_count": 7
@@ -6108,23 +6116,23 @@
     "related": [
       {
         "tag": "earth",
-        "score": 6.6115
+        "score": 6.6146
       },
       {
         "tag": "evolution",
-        "score": 4.9017
+        "score": 4.9041
       },
       {
         "tag": "beauty",
-        "score": 4.1545
+        "score": 4.1569
       },
       {
         "tag": "humanity",
-        "score": 4.0813
+        "score": 4.0851
       },
       {
         "tag": "patience",
-        "score": 3.8087
+        "score": 3.8106
       },
       {
         "tag": "australia",
@@ -6132,39 +6140,39 @@
       },
       {
         "tag": "the sea",
-        "score": 3.2923
+        "score": 3.2943
       },
       {
         "tag": "perception",
-        "score": 2.4856
+        "score": 2.488
       },
       {
         "tag": "destruction",
-        "score": 2.4643
+        "score": 2.4662
       },
       {
         "tag": "wonder",
-        "score": 2.4015
+        "score": 2.4034
       },
       {
         "tag": "order",
-        "score": 2.2858
+        "score": 2.2877
       },
       {
         "tag": "science",
-        "score": 2.1323
+        "score": 2.1342
       },
       {
         "tag": "cities",
-        "score": 1.9976
+        "score": 1.9995
       },
       {
         "tag": "decay",
-        "score": 1.8776
+        "score": 1.8795
       },
       {
         "tag": "time",
-        "score": 1.6709
+        "score": 1.6542
       }
     ],
     "quote_count": 36
@@ -6173,7 +6181,7 @@
     "related": [
       {
         "tag": "decay",
-        "score": 4.2914
+        "score": 4.2933
       },
       {
         "tag": "chaos",
@@ -6189,7 +6197,7 @@
       },
       {
         "tag": "death",
-        "score": 3.439
+        "score": 3.4409
       },
       {
         "tag": "time",
@@ -6202,19 +6210,19 @@
     "related": [
       {
         "tag": "labour",
-        "score": 7.638
+        "score": 7.6411
       },
       {
         "tag": "collaboration",
-        "score": 5.2014
+        "score": 5.2038
       },
       {
         "tag": "capitalism",
-        "score": 5.1541
+        "score": 5.1572
       },
       {
         "tag": "creativity",
-        "score": 3.984
+        "score": 3.9623
       },
       {
         "tag": "process",
@@ -6222,7 +6230,7 @@
       },
       {
         "tag": "machines",
-        "score": 3.2847
+        "score": 3.2866
       },
       {
         "tag": "success",
@@ -6230,35 +6238,35 @@
       },
       {
         "tag": "mistakes",
-        "score": 2.9965
+        "score": 2.9984
       },
       {
         "tag": "design",
-        "score": 2.9656
+        "score": 2.9684
       },
       {
         "tag": "making",
-        "score": 2.4697
+        "score": 2.4716
       },
       {
         "tag": "the self",
-        "score": 2.0779
+        "score": 2.0798
       },
       {
         "tag": "progress",
-        "score": 1.5617
+        "score": 1.5636
       },
       {
         "tag": "technology",
-        "score": 1.1631
+        "score": 1.165
       },
       {
         "tag": "time",
-        "score": 1.1163
+        "score": 1.1031
       },
       {
         "tag": "existence",
-        "score": 0.789
+        "score": 0.7909
       }
     ],
     "quote_count": 29
@@ -6267,15 +6275,15 @@
     "related": [
       {
         "tag": "money",
-        "score": 9.7034
+        "score": 9.7075
       },
       {
         "tag": "work",
-        "score": 5.1541
+        "score": 5.1572
       },
       {
         "tag": "economics",
-        "score": 4.646
+        "score": 4.6479
       },
       {
         "tag": "consumption",
@@ -6283,11 +6291,11 @@
       },
       {
         "tag": "america",
-        "score": 3.7271
+        "score": 3.7295
       },
       {
         "tag": "utopia",
-        "score": 3.7151
+        "score": 3.717
       },
       {
         "tag": "property",
@@ -6299,7 +6307,7 @@
       },
       {
         "tag": "society",
-        "score": 3.394
+        "score": 3.3974
       },
       {
         "tag": "jobs",
@@ -6307,23 +6315,23 @@
       },
       {
         "tag": "government",
-        "score": 3.123
+        "score": 3.1249
       },
       {
         "tag": "technology",
-        "score": 2.8756
+        "score": 2.8784
       },
       {
         "tag": "control",
-        "score": 2.3167
+        "score": 2.3186
       },
       {
         "tag": "decay",
-        "score": 2.1537
+        "score": 2.1556
       },
       {
         "tag": "existence",
-        "score": 1.6062
+        "score": 1.6086
       }
     ],
     "quote_count": 28
@@ -6332,7 +6340,7 @@
     "related": [
       {
         "tag": "work",
-        "score": 5.2014
+        "score": 5.2038
       },
       {
         "tag": "process",
@@ -6340,7 +6348,7 @@
       },
       {
         "tag": "creativity",
-        "score": 3.8477
+        "score": 3.8322
       },
       {
         "tag": "making",
@@ -6352,7 +6360,7 @@
       },
       {
         "tag": "existence",
-        "score": 2.3502
+        "score": 2.3521
       }
     ],
     "quote_count": 7
@@ -6361,7 +6369,7 @@
     "related": [
       {
         "tag": "odds",
-        "score": 6.0222
+        "score": 6.0241
       },
       {
         "tag": "logic",
@@ -6377,7 +6385,7 @@
       },
       {
         "tag": "understanding",
-        "score": 2.6646
+        "score": 2.6665
       }
     ],
     "quote_count": 6
@@ -6386,27 +6394,27 @@
     "related": [
       {
         "tag": "serendipity",
-        "score": 6.5274
+        "score": 6.5298
       },
       {
         "tag": "wandering",
-        "score": 6.3137
+        "score": 6.3161
       },
       {
         "tag": "the self",
-        "score": 5.4508
+        "score": 5.4536
       },
       {
         "tag": "walking",
-        "score": 4.549
+        "score": 4.5514
       },
       {
         "tag": "adventure",
-        "score": 4.1662
+        "score": 4.1681
       },
       {
         "tag": "looking",
-        "score": 3.6498
+        "score": 3.6517
       },
       {
         "tag": "travel",
@@ -6414,15 +6422,15 @@
       },
       {
         "tag": "experience",
-        "score": 2.9593
+        "score": 2.9612
       },
       {
         "tag": "understanding",
-        "score": 2.8526
+        "score": 2.855
       },
       {
         "tag": "books",
-        "score": 2.4661
+        "score": 2.468
       }
     ],
     "quote_count": 13
@@ -6430,20 +6438,20 @@
   "the new": {
     "related": [
       {
+        "tag": "creativity",
+        "score": 5.0585
+      },
+      {
         "tag": "ideas",
-        "score": 5.1851
+        "score": 5.0345
       },
       {
         "tag": "technology",
-        "score": 4.5326
+        "score": 4.382
       },
       {
         "tag": "invention",
-        "score": 4.4544
-      },
-      {
-        "tag": "creativity",
-        "score": 4.356
+        "score": 4.3516
       },
       {
         "tag": "originality",
@@ -6451,18 +6459,18 @@
       },
       {
         "tag": "imagination",
-        "score": 3.8715
+        "score": 3.7687
       },
       {
         "tag": "connections",
-        "score": 3.8715
+        "score": 3.7687
       },
       {
         "tag": "change",
-        "score": 2.212
+        "score": 2.1092
       }
     ],
-    "quote_count": 10
+    "quote_count": 11
   },
   "simplification": {
     "related": [
@@ -6489,27 +6497,27 @@
     "related": [
       {
         "tag": "government",
-        "score": 7.9218
-      },
-      {
-        "tag": "anarchy",
-        "score": 5.4074
+        "score": 7.9246
       },
       {
         "tag": "control",
-        "score": 5.4071
+        "score": 5.4096
+      },
+      {
+        "tag": "anarchy",
+        "score": 5.4094
       },
       {
         "tag": "rules",
-        "score": 4.4766
+        "score": 4.4785
       },
       {
         "tag": "order",
-        "score": 4.0848
+        "score": 4.0867
       },
       {
         "tag": "society",
-        "score": 2.2322
+        "score": 2.2341
       }
     ],
     "quote_count": 7
@@ -6518,15 +6526,15 @@
     "related": [
       {
         "tag": "reality",
-        "score": 4.9407
+        "score": 4.9431
       },
       {
         "tag": "action",
-        "score": 4.4766
+        "score": 4.4785
       },
       {
         "tag": "capitalism",
-        "score": 3.7151
+        "score": 3.717
       }
     ],
     "quote_count": 7
@@ -6535,7 +6543,7 @@
     "related": [
       {
         "tag": "capitalism",
-        "score": 4.646
+        "score": 4.6479
       },
       {
         "tag": "money",
@@ -6560,11 +6568,11 @@
     "related": [
       {
         "tag": "media",
-        "score": 3.9244
+        "score": 3.9263
       },
       {
         "tag": "intelligence",
-        "score": 3.5635
+        "score": 3.5654
       },
       {
         "tag": "technology",
@@ -6576,15 +6584,15 @@
       },
       {
         "tag": "progress",
-        "score": 2.8469
+        "score": 2.8488
       },
       {
         "tag": "knowledge",
-        "score": 2.2721
+        "score": 2.274
       },
       {
         "tag": "understanding",
-        "score": 2.2192
+        "score": 2.2211
       }
     ],
     "quote_count": 9
@@ -6618,15 +6626,15 @@
     "related": [
       {
         "tag": "writing",
-        "score": 5.5182
+        "score": 5.4743
       },
       {
         "tag": "purpose",
-        "score": 4.0614
+        "score": 4.0638
       },
       {
         "tag": "books",
-        "score": 3.9055
+        "score": 3.9079
       },
       {
         "tag": "poetry",
@@ -6634,7 +6642,7 @@
       },
       {
         "tag": "reading",
-        "score": 3.3
+        "score": 3.3019
       },
       {
         "tag": "storytelling",
@@ -6642,7 +6650,7 @@
       },
       {
         "tag": "knowledge",
-        "score": 2.0517
+        "score": 2.0536
       }
     ],
     "quote_count": 11
@@ -6651,23 +6659,23 @@
     "related": [
       {
         "tag": "nature",
-        "score": 4.9017
+        "score": 4.9041
       },
       {
         "tag": "humanity",
-        "score": 4.5094
+        "score": 4.5122
       },
       {
         "tag": "change",
-        "score": 3.8477
+        "score": 3.8501
       },
       {
         "tag": "technology",
-        "score": 2.7243
+        "score": 2.7262
       },
       {
         "tag": "time",
-        "score": 2.6776
+        "score": 2.6643
       }
     ],
     "quote_count": 7
@@ -6676,15 +6684,15 @@
     "related": [
       {
         "tag": "perception",
-        "score": 5.1166
+        "score": 5.1194
       },
       {
         "tag": "architecture",
-        "score": 4.8153
+        "score": 4.8172
       },
       {
         "tag": "nature",
-        "score": 4.1545
+        "score": 4.1569
       },
       {
         "tag": "wonder",
@@ -6704,11 +6712,11 @@
       },
       {
         "tag": "design",
-        "score": 3.3787
+        "score": 3.3811
       },
       {
         "tag": "cities",
-        "score": 3.2044
+        "score": 3.2063
       },
       {
         "tag": "music",
@@ -6716,7 +6724,7 @@
       },
       {
         "tag": "art",
-        "score": 2.8469
+        "score": 2.8187
       }
     ],
     "quote_count": 12
@@ -6725,15 +6733,15 @@
     "related": [
       {
         "tag": "consciousness",
-        "score": 5.1314
+        "score": 5.1333
       },
       {
         "tag": "perception",
-        "score": 3.4926
+        "score": 3.4945
       },
       {
         "tag": "truth",
-        "score": 2.8623
+        "score": 2.8642
       }
     ],
     "quote_count": 6
@@ -6742,15 +6750,15 @@
     "related": [
       {
         "tag": "discovery",
-        "score": 6.5274
+        "score": 6.5298
       },
       {
         "tag": "libraries",
-        "score": 4.2541
+        "score": 4.256
       },
       {
         "tag": "walking",
-        "score": 4.009
+        "score": 4.0109
       },
       {
         "tag": "luck",
@@ -6758,7 +6766,7 @@
       },
       {
         "tag": "books",
-        "score": 3.3155
+        "score": 3.3174
       }
     ],
     "quote_count": 6
@@ -6783,7 +6791,7 @@
       },
       {
         "tag": "humanity",
-        "score": 3.2475
+        "score": 3.2494
       }
     ],
     "quote_count": 3
@@ -6792,15 +6800,15 @@
     "related": [
       {
         "tag": "lying",
-        "score": 10.4609
+        "score": 10.464
       },
       {
         "tag": "falsehood",
-        "score": 9.4727
+        "score": 9.4761
       },
       {
         "tag": "truth",
-        "score": 6.0337
+        "score": 6.0368
       }
     ],
     "quote_count": 7
@@ -6809,15 +6817,15 @@
     "related": [
       {
         "tag": "liars",
-        "score": 10.4609
+        "score": 10.464
       },
       {
         "tag": "falsehood",
-        "score": 8.6718
+        "score": 8.6749
       },
       {
         "tag": "truth",
-        "score": 4.1739
+        "score": 4.1763
       }
     ],
     "quote_count": 6
@@ -6826,31 +6834,31 @@
     "related": [
       {
         "tag": "uncertainty",
-        "score": 12.8508
+        "score": 12.8551
       },
       {
         "tag": "certainty",
-        "score": 5.9302
+        "score": 5.9326
       },
       {
         "tag": "pleasure",
-        "score": 3.8087
+        "score": 3.8106
       },
       {
         "tag": "knowledge",
-        "score": 3.622
+        "score": 3.6248
       },
       {
         "tag": "facts",
-        "score": 3.5635
+        "score": 3.5654
       },
       {
         "tag": "perspective",
-        "score": 3.4756
+        "score": 3.478
       },
       {
         "tag": "happiness",
-        "score": 3.1428
+        "score": 3.1447
       },
       {
         "tag": "failure",
@@ -6858,11 +6866,11 @@
       },
       {
         "tag": "time",
-        "score": 2.8843
+        "score": 2.8676
       },
       {
         "tag": "truth",
-        "score": 1.8558
+        "score": 1.8577
       }
     ],
     "quote_count": 15
@@ -6871,19 +6879,19 @@
     "related": [
       {
         "tag": "doubt",
-        "score": 12.8508
+        "score": 12.8551
       },
       {
         "tag": "perspective",
-        "score": 4.8571
+        "score": 4.8599
       },
       {
         "tag": "certainty",
-        "score": 4.4993
+        "score": 4.5012
       },
       {
         "tag": "knowledge",
-        "score": 3.9811
+        "score": 3.9839
       },
       {
         "tag": "prediction",
@@ -6903,11 +6911,11 @@
       },
       {
         "tag": "time",
-        "score": 2.0855
+        "score": 2.0723
       },
       {
         "tag": "understanding",
-        "score": 1.9032
+        "score": 1.9051
       }
     ],
     "quote_count": 12
@@ -6916,11 +6924,11 @@
     "related": [
       {
         "tag": "thought",
-        "score": 5.461
+        "score": 5.463
       },
       {
         "tag": "understanding",
-        "score": 4.197
+        "score": 4.1997
       },
       {
         "tag": "the mind",
@@ -6932,7 +6940,7 @@
       },
       {
         "tag": "knowledge",
-        "score": 3.2831
+        "score": 3.2855
       },
       {
         "tag": "ethics",
@@ -6944,15 +6952,15 @@
       },
       {
         "tag": "thinking",
-        "score": 3.0171
+        "score": 3.019
       },
       {
         "tag": "individuality",
-        "score": 2.852
+        "score": 2.8539
       },
       {
         "tag": "life",
-        "score": 1.7525
+        "score": 1.7544
       }
     ],
     "quote_count": 10
@@ -6973,11 +6981,11 @@
       },
       {
         "tag": "humanity",
-        "score": 3.6991
+        "score": 3.7015
       },
       {
         "tag": "humankind",
-        "score": 3.6712
+        "score": 3.6731
       },
       {
         "tag": "danger",
@@ -6985,11 +6993,11 @@
       },
       {
         "tag": "death",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "society",
-        "score": 2.4015
+        "score": 2.4034
       }
     ],
     "quote_count": 6
@@ -6998,23 +7006,23 @@
     "related": [
       {
         "tag": "government",
-        "score": 5.3681
+        "score": 5.3705
       },
       {
         "tag": "power",
-        "score": 5.1677
+        "score": 5.1705
       },
       {
         "tag": "revolution",
-        "score": 5.1544
+        "score": 5.1568
       },
       {
         "tag": "rules",
-        "score": 5.1544
+        "score": 5.1568
       },
       {
         "tag": "politics",
-        "score": 4.5702
+        "score": 4.5721
       },
       {
         "tag": "freedom",
@@ -7022,39 +7030,39 @@
       },
       {
         "tag": "spirit",
-        "score": 3.9043
+        "score": 3.9062
       },
       {
         "tag": "history",
-        "score": 3.7342
+        "score": 3.7366
       },
       {
         "tag": "order",
-        "score": 3.2475
+        "score": 3.2494
       },
       {
         "tag": "society",
-        "score": 3.1591
+        "score": 3.1619
       },
       {
         "tag": "change",
-        "score": 2.7913
+        "score": 2.7937
       },
       {
         "tag": "humankind",
-        "score": 2.6646
+        "score": 2.6665
       },
       {
         "tag": "individuality",
-        "score": 2.4066
+        "score": 2.4085
       },
       {
         "tag": "perspective",
-        "score": 2.3089
+        "score": 2.3108
       },
       {
         "tag": "death",
-        "score": 1.9871
+        "score": 1.989
       }
     ],
     "quote_count": 15
@@ -7063,11 +7071,11 @@
     "related": [
       {
         "tag": "power",
-        "score": 5.3226
+        "score": 5.325
       },
       {
         "tag": "rebellion",
-        "score": 4.5702
+        "score": 4.5721
       },
       {
         "tag": "government",
@@ -7079,7 +7087,7 @@
       },
       {
         "tag": "history",
-        "score": 3.5205
+        "score": 3.5224
       },
       {
         "tag": "revolution",
@@ -7100,7 +7108,7 @@
       },
       {
         "tag": "writing",
-        "score": 4.1166
+        "score": 4.0867
       },
       {
         "tag": "words",
@@ -7121,19 +7129,19 @@
     "related": [
       {
         "tag": "the past",
-        "score": 7.4536
+        "score": 7.4567
       },
       {
         "tag": "the future",
-        "score": 6.9027
+        "score": 6.9058
       },
       {
         "tag": "time",
-        "score": 5.5584
+        "score": 5.5367
       },
       {
         "tag": "change",
-        "score": 3.4994
+        "score": 3.5018
       }
     ],
     "quote_count": 9
@@ -7142,7 +7150,7 @@
     "related": [
       {
         "tag": "design",
-        "score": 2.8243
+        "score": 2.8262
       }
     ],
     "quote_count": 7
@@ -7151,11 +7159,11 @@
     "related": [
       {
         "tag": "truth",
-        "score": 7.8662
+        "score": 7.8702
       },
       {
         "tag": "talking",
-        "score": 4.2541
+        "score": 4.256
       },
       {
         "tag": "ethics",
@@ -7163,19 +7171,19 @@
       },
       {
         "tag": "falsehood",
-        "score": 3.549
+        "score": 3.5509
       },
       {
         "tag": "death",
-        "score": 2.2322
+        "score": 2.2341
       },
       {
         "tag": "existence",
-        "score": 1.7581
+        "score": 1.76
       },
       {
         "tag": "humanity",
-        "score": 1.7247
+        "score": 1.7266
       }
     ],
     "quote_count": 12
@@ -7184,11 +7192,11 @@
     "related": [
       {
         "tag": "honesty",
-        "score": 4.2541
+        "score": 4.256
       },
       {
         "tag": "words",
-        "score": 4.2269
+        "score": 4.1959
       },
       {
         "tag": "language",
@@ -7196,15 +7204,15 @@
       },
       {
         "tag": "truth",
-        "score": 3.4658
+        "score": 3.4682
       },
       {
         "tag": "humanity",
-        "score": 2.991
+        "score": 2.9934
       },
       {
         "tag": "society",
-        "score": 1.8404
+        "score": 1.8423
       }
     ],
     "quote_count": 10
@@ -7222,11 +7230,11 @@
     "related": [
       {
         "tag": "mistakes",
-        "score": 5.8192
+        "score": 5.8216
       },
       {
         "tag": "success",
-        "score": 4.8463
+        "score": 4.8482
       },
       {
         "tag": "learning",
@@ -7234,7 +7242,7 @@
       },
       {
         "tag": "experience",
-        "score": 3.2475
+        "score": 3.2494
       },
       {
         "tag": "doubt",
@@ -7242,7 +7250,7 @@
       },
       {
         "tag": "life",
-        "score": 2.7734
+        "score": 2.7758
       }
     ],
     "quote_count": 10
@@ -7263,15 +7271,15 @@
       },
       {
         "tag": "individuality",
-        "score": 3.6945
+        "score": 3.6969
       },
       {
         "tag": "the mind",
-        "score": 3.6393
+        "score": 3.6412
       },
       {
         "tag": "direction",
-        "score": 3.439
+        "score": 3.4409
       },
       {
         "tag": "authority",
@@ -7291,7 +7299,7 @@
       },
       {
         "tag": "power",
-        "score": 2.8419
+        "score": 2.8438
       }
     ],
     "quote_count": 14
@@ -7300,7 +7308,7 @@
     "related": [
       {
         "tag": "adventure",
-        "score": 4.6996
+        "score": 4.7015
       },
       {
         "tag": "australia",
@@ -7320,7 +7328,7 @@
       },
       {
         "tag": "experience",
-        "score": 3.4926
+        "score": 3.4945
       },
       {
         "tag": "the world",
@@ -7332,7 +7340,7 @@
       },
       {
         "tag": "life",
-        "score": 1.9976
+        "score": 1.9995
       }
     ],
     "quote_count": 8
@@ -7366,7 +7374,7 @@
     "related": [
       {
         "tag": "imagination",
-        "score": 4.1166
+        "score": 4.1185
       },
       {
         "tag": "play",
@@ -7378,7 +7386,7 @@
       },
       {
         "tag": "creativity",
-        "score": 3.6626
+        "score": 3.6471
       },
       {
         "tag": "memory",
@@ -7395,7 +7403,7 @@
     "related": [
       {
         "tag": "ageing",
-        "score": 9.0954
+        "score": 9.0985
       },
       {
         "tag": "memory",
@@ -7411,15 +7419,15 @@
       },
       {
         "tag": "death",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "time",
-        "score": 2.8469
+        "score": 2.8337
       },
       {
         "tag": "existence",
-        "score": 2.5195
+        "score": 2.5214
       }
     ],
     "quote_count": 6
@@ -7428,7 +7436,7 @@
     "related": [
       {
         "tag": "purpose",
-        "score": 5.3315
+        "score": 5.3343
       },
       {
         "tag": "interpretation",
@@ -7436,7 +7444,7 @@
       },
       {
         "tag": "existence",
-        "score": 3.9844
+        "score": 3.9872
       },
       {
         "tag": "storytelling",
@@ -7444,19 +7452,19 @@
       },
       {
         "tag": "memory",
-        "score": 3.0782
+        "score": 3.0801
       },
       {
         "tag": "life",
-        "score": 2.7734
+        "score": 2.7758
       },
       {
         "tag": "death",
-        "score": 2.4325
+        "score": 2.4344
       },
       {
         "tag": "knowledge",
-        "score": 2.1564
+        "score": 2.1583
       }
     ],
     "quote_count": 10
@@ -7465,15 +7473,15 @@
     "related": [
       {
         "tag": "ideas",
-        "score": 6.1723
+        "score": 6.1754
       },
       {
         "tag": "creativity",
-        "score": 5.2493
+        "score": 5.2293
       },
       {
         "tag": "the new",
-        "score": 4.4544
+        "score": 4.3516
       },
       {
         "tag": "originality",
@@ -7481,11 +7489,11 @@
       },
       {
         "tag": "money",
-        "score": 3.8087
+        "score": 3.8106
       },
       {
         "tag": "technology",
-        "score": 2.3325
+        "score": 2.3344
       }
     ],
     "quote_count": 10
@@ -7494,35 +7502,35 @@
     "related": [
       {
         "tag": "age",
-        "score": 9.0954
+        "score": 9.0985
       },
       {
         "tag": "time",
-        "score": 6.0883
+        "score": 6.0632
       },
       {
         "tag": "death",
-        "score": 5.6572
+        "score": 5.6606
       },
       {
         "tag": "dreams",
-        "score": 4.009
+        "score": 4.0109
       },
       {
         "tag": "life",
-        "score": 3.7733
+        "score": 3.7764
       },
       {
         "tag": "existence",
-        "score": 3.3319
+        "score": 3.3347
       },
       {
         "tag": "happiness",
-        "score": 3.1428
+        "score": 3.1447
       },
       {
         "tag": "change",
-        "score": 2.7913
+        "score": 2.7937
       }
     ],
     "quote_count": 15
@@ -7535,23 +7543,23 @@
       },
       {
         "tag": "art",
-        "score": 2.6018
+        "score": 2.5736
       },
       {
         "tag": "death",
-        "score": 1.9871
+        "score": 1.989
       },
       {
         "tag": "existence",
-        "score": 1.513
+        "score": 1.5149
       },
       {
         "tag": "humanity",
-        "score": 1.4796
+        "score": 1.4815
       },
       {
         "tag": "life",
-        "score": 1.3071
+        "score": 1.309
       }
     ],
     "quote_count": 15
@@ -7581,11 +7589,11 @@
     "related": [
       {
         "tag": "expectations",
-        "score": 5.1314
+        "score": 5.1333
       },
       {
         "tag": "facts",
-        "score": 4.1247
+        "score": 4.1266
       },
       {
         "tag": "the mind",
@@ -7605,15 +7613,15 @@
       },
       {
         "tag": "reality",
-        "score": 3.1939
+        "score": 3.1958
       },
       {
         "tag": "perception",
-        "score": 3.0472
+        "score": 3.0491
       },
       {
         "tag": "truth",
-        "score": 2.4169
+        "score": 2.4188
       }
     ],
     "quote_count": 9
@@ -7622,43 +7630,43 @@
     "related": [
       {
         "tag": "truth",
-        "score": 7.9094
+        "score": 7.9136
       },
       {
         "tag": "consciousness",
-        "score": 4.1247
+        "score": 4.1266
       },
       {
         "tag": "doubt",
-        "score": 3.5635
+        "score": 3.5654
       },
       {
         "tag": "perspective",
-        "score": 3.4756
+        "score": 3.478
       },
       {
         "tag": "science",
-        "score": 3.094
+        "score": 3.0959
       },
       {
         "tag": "storytelling",
-        "score": 2.7312
+        "score": 2.7331
       },
       {
         "tag": "reality",
-        "score": 2.6327
+        "score": 2.6346
       },
       {
         "tag": "history",
-        "score": 2.5139
+        "score": 2.5158
       },
       {
         "tag": "creativity",
-        "score": 1.7667
+        "score": 1.7544
       },
       {
         "tag": "knowledge",
-        "score": 1.711
+        "score": 1.7129
       }
     ],
     "quote_count": 15
@@ -7667,19 +7675,19 @@
     "related": [
       {
         "tag": "travel",
-        "score": 4.6996
+        "score": 4.7015
       },
       {
         "tag": "experience",
-        "score": 4.66
+        "score": 4.6624
       },
       {
         "tag": "discovery",
-        "score": 4.1662
+        "score": 4.1681
       },
       {
         "tag": "the unknown",
-        "score": 3.8715
+        "score": 3.8734
       },
       {
         "tag": "australia",
@@ -7691,7 +7699,7 @@
       },
       {
         "tag": "walking",
-        "score": 3.4478
+        "score": 3.4497
       },
       {
         "tag": "danger",
@@ -7699,11 +7707,11 @@
       },
       {
         "tag": "knowledge",
-        "score": 2.1564
+        "score": 2.1583
       },
       {
         "tag": "life",
-        "score": 1.7525
+        "score": 1.7544
       }
     ],
     "quote_count": 10
@@ -7712,15 +7720,15 @@
     "related": [
       {
         "tag": "purpose",
-        "score": 5.3315
+        "score": 5.3343
       },
       {
         "tag": "understanding",
-        "score": 3.2163
+        "score": 3.2187
       },
       {
         "tag": "knowledge",
-        "score": 2.1564
+        "score": 2.1583
       }
     ],
     "quote_count": 10
@@ -7729,7 +7737,7 @@
     "related": [
       {
         "tag": "hell",
-        "score": 5.3317
+        "score": 5.3336
       },
       {
         "tag": "god",
@@ -7754,7 +7762,7 @@
     "related": [
       {
         "tag": "odds",
-        "score": 6.4677
+        "score": 6.4696
       },
       {
         "tag": "luck",
@@ -7770,7 +7778,7 @@
       },
       {
         "tag": "life",
-        "score": 2.759
+        "score": 2.7609
       }
     ],
     "quote_count": 4
@@ -7779,11 +7787,11 @@
     "related": [
       {
         "tag": "gambling",
-        "score": 6.4677
+        "score": 6.4696
       },
       {
         "tag": "mathematics",
-        "score": 6.0222
+        "score": 6.0241
       },
       {
         "tag": "chance",
@@ -7812,7 +7820,7 @@
       },
       {
         "tag": "rebellion",
-        "score": 3.9043
+        "score": 3.9062
       },
       {
         "tag": "the self",
@@ -7828,15 +7836,15 @@
       },
       {
         "tag": "purpose",
-        "score": 2.7732
+        "score": 2.7751
       },
       {
         "tag": "books",
-        "score": 2.6496
+        "score": 2.6515
       },
       {
         "tag": "life",
-        "score": 1.6478
+        "score": 1.6497
       }
     ],
     "quote_count": 11
@@ -7845,23 +7853,23 @@
     "related": [
       {
         "tag": "knowledge",
-        "score": 6.6751
+        "score": 6.6793
       },
       {
         "tag": "patience",
-        "score": 4.3497
+        "score": 4.3516
       },
       {
         "tag": "truth",
-        "score": 3.982
+        "score": 3.9851
       },
       {
         "tag": "intelligence",
-        "score": 3.8197
+        "score": 3.8221
       },
       {
         "tag": "values",
-        "score": 3.704
+        "score": 3.7059
       },
       {
         "tag": "acceptance",
@@ -7881,27 +7889,27 @@
       },
       {
         "tag": "the past",
-        "score": 2.5816
+        "score": 2.5835
       },
       {
         "tag": "history",
-        "score": 2.0932
+        "score": 2.0951
       },
       {
         "tag": "words",
-        "score": 2.0382
+        "score": 2.0137
       },
       {
         "tag": "learning",
-        "score": 1.8424
+        "score": 1.8443
       },
       {
         "tag": "society",
-        "score": 1.7915
+        "score": 1.7939
       },
       {
         "tag": "time",
-        "score": 1.4197
+        "score": 1.4065
       }
     ],
     "quote_count": 22
@@ -7910,19 +7918,19 @@
     "related": [
       {
         "tag": "technology",
-        "score": 7.7109
+        "score": 7.7147
       },
       {
         "tag": "progress",
-        "score": 6.0961
+        "score": 6.0992
       },
       {
         "tag": "work",
-        "score": 3.2847
+        "score": 3.2866
       },
       {
         "tag": "humanity",
-        "score": 1.9249
+        "score": 1.9268
       }
     ],
     "quote_count": 10
@@ -7931,7 +7939,7 @@
     "related": [
       {
         "tag": "darkness",
-        "score": 9.9575
+        "score": 9.9611
       },
       {
         "tag": "dreams",
@@ -7947,11 +7955,11 @@
       },
       {
         "tag": "death",
-        "score": 2.6776
+        "score": 2.6795
       },
       {
         "tag": "existence",
-        "score": 2.2035
+        "score": 2.2054
       }
     ],
     "quote_count": 8
@@ -7972,7 +7980,7 @@
       },
       {
         "tag": "society",
-        "score": 3.163
+        "score": 3.1649
       }
     ],
     "quote_count": 3
@@ -7981,7 +7989,7 @@
     "related": [
       {
         "tag": "collecting",
-        "score": 4.7415
+        "score": 4.7435
       },
       {
         "tag": "property",
@@ -8001,7 +8009,7 @@
       },
       {
         "tag": "society",
-        "score": 2.2322
+        "score": 2.2341
       }
     ],
     "quote_count": 7
@@ -8010,55 +8018,55 @@
     "related": [
       {
         "tag": "books",
-        "score": 5.9837
+        "score": 5.9871
       },
       {
         "tag": "libraries",
-        "score": 5.6716
+        "score": 5.6744
       },
       {
         "tag": "ideas",
-        "score": 4.3311
+        "score": 4.3339
       },
       {
         "tag": "reading",
-        "score": 4.1228
+        "score": 4.1252
       },
       {
         "tag": "the new",
-        "score": 3.8715
+        "score": 3.7687
       },
       {
         "tag": "collecting",
-        "score": 3.7668
+        "score": 3.7687
       },
       {
         "tag": "seeing",
-        "score": 3.6717
+        "score": 3.6741
       },
       {
         "tag": "the brain",
-        "score": 3.426
+        "score": 3.4279
       },
       {
         "tag": "order",
-        "score": 3.11
+        "score": 3.1119
       },
       {
         "tag": "vision",
-        "score": 2.9097
+        "score": 2.9116
       },
       {
         "tag": "perception",
-        "score": 2.3486
+        "score": 2.3505
       },
       {
         "tag": "knowledge",
-        "score": 1.5736
+        "score": 1.5755
       },
       {
         "tag": "understanding",
-        "score": 1.5206
+        "score": 1.5225
       }
     ],
     "quote_count": 17
@@ -8087,7 +8095,7 @@
       },
       {
         "tag": "creativity",
-        "score": 2.9735
+        "score": 2.9612
       }
     ],
     "quote_count": 5
@@ -8096,11 +8104,11 @@
     "related": [
       {
         "tag": "doubt",
-        "score": 5.9302
+        "score": 5.9326
       },
       {
         "tag": "uncertainty",
-        "score": 4.4993
+        "score": 4.5012
       },
       {
         "tag": "faith",
@@ -8116,7 +8124,7 @@
       },
       {
         "tag": "knowledge",
-        "score": 2.4015
+        "score": 2.4034
       }
     ],
     "quote_count": 8
@@ -8125,7 +8133,7 @@
     "related": [
       {
         "tag": "nature",
-        "score": 6.6115
+        "score": 6.6146
       },
       {
         "tag": "the world",
@@ -8133,7 +8141,7 @@
       },
       {
         "tag": "humanity",
-        "score": 3.9354
+        "score": 3.9382
       },
       {
         "tag": "the sea",
@@ -8145,11 +8153,11 @@
       },
       {
         "tag": "death",
-        "score": 2.4325
+        "score": 2.4344
       },
       {
         "tag": "time",
-        "score": 2.2858
+        "score": 2.2725
       }
     ],
     "quote_count": 10
@@ -8158,7 +8166,7 @@
     "related": [
       {
         "tag": "art",
-        "score": 5.3681
+        "score": 5.3325
       },
       {
         "tag": "seeing",
@@ -8183,11 +8191,11 @@
     "related": [
       {
         "tag": "time",
-        "score": 4.4072
+        "score": 4.3905
       },
       {
         "tag": "wisdom",
-        "score": 4.3497
+        "score": 4.3516
       },
       {
         "tag": "calmness",
@@ -8195,7 +8203,7 @@
       },
       {
         "tag": "nature",
-        "score": 3.8087
+        "score": 3.8106
       },
       {
         "tag": "acceptance",
@@ -8208,19 +8216,19 @@
     "related": [
       {
         "tag": "the world",
-        "score": 3.5205
+        "score": 3.5224
       },
       {
         "tag": "life",
-        "score": 3.4815
+        "score": 3.4839
       },
       {
         "tag": "death",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "existence",
-        "score": 2.5195
+        "score": 2.5214
       }
     ],
     "quote_count": 6
@@ -8241,7 +8249,7 @@
       },
       {
         "tag": "nature",
-        "score": 3.2923
+        "score": 3.2943
       },
       {
         "tag": "the world",
@@ -8253,7 +8261,7 @@
       },
       {
         "tag": "death",
-        "score": 2.6776
+        "score": 2.6795
       }
     ],
     "quote_count": 8
@@ -8262,11 +8270,11 @@
     "related": [
       {
         "tag": "progress",
-        "score": 4.5029
+        "score": 4.5053
       },
       {
         "tag": "change",
-        "score": 3.8477
+        "score": 3.8501
       },
       {
         "tag": "learning",
@@ -8283,11 +8291,11 @@
     "related": [
       {
         "tag": "beauty",
-        "score": 4.8153
+        "score": 4.8172
       },
       {
         "tag": "cities",
-        "score": 3.9659
+        "score": 3.9678
       },
       {
         "tag": "art",
@@ -8299,7 +8307,7 @@
       },
       {
         "tag": "design",
-        "score": 2.9936
+        "score": 2.9955
       },
       {
         "tag": "making",
@@ -8312,11 +8320,11 @@
     "related": [
       {
         "tag": "death",
-        "score": 6.1536
+        "score": 6.1564
       },
       {
         "tag": "life",
-        "score": 2.759
+        "score": 2.7609
       }
     ],
     "quote_count": 4
@@ -8349,11 +8357,11 @@
       },
       {
         "tag": "humanity",
-        "score": 2.0407
+        "score": 2.0426
       },
       {
         "tag": "life",
-        "score": 1.8682
+        "score": 1.8701
       }
     ],
     "quote_count": 9
@@ -8366,7 +8374,7 @@
       },
       {
         "tag": "individuality",
-        "score": 3.6135
+        "score": 3.6154
       },
       {
         "tag": "garbage",
@@ -8374,7 +8382,7 @@
       },
       {
         "tag": "technology",
-        "score": 3.094
+        "score": 3.0959
       }
     ],
     "quote_count": 5
@@ -8412,7 +8420,7 @@
     "related": [
       {
         "tag": "individuality",
-        "score": 4.1747
+        "score": 4.1766
       }
     ],
     "quote_count": 3
@@ -8429,15 +8437,15 @@
       },
       {
         "tag": "existence",
-        "score": 2.2035
+        "score": 2.2054
       },
       {
         "tag": "humanity",
-        "score": 2.17
+        "score": 2.1719
       },
       {
         "tag": "life",
-        "score": 1.9976
+        "score": 1.9995
       }
     ],
     "quote_count": 8
@@ -8463,11 +8471,11 @@
     "related": [
       {
         "tag": "violence",
-        "score": 5.7771
+        "score": 5.779
       },
       {
         "tag": "humanity",
-        "score": 3.2475
+        "score": 3.2494
       }
     ],
     "quote_count": 3
@@ -8505,7 +8513,7 @@
       },
       {
         "tag": "education",
-        "score": 3.5018
+        "score": 3.5037
       },
       {
         "tag": "libraries",
@@ -8517,19 +8525,19 @@
       },
       {
         "tag": "storytelling",
-        "score": 2.807
+        "score": 2.8089
       },
       {
         "tag": "art",
-        "score": 2.6776
+        "score": 2.6494
       },
       {
         "tag": "perspective",
-        "score": 2.3847
+        "score": 2.3866
       },
       {
         "tag": "understanding",
-        "score": 1.7339
+        "score": 1.7358
       }
     ],
     "quote_count": 14
@@ -8538,15 +8546,15 @@
     "related": [
       {
         "tag": "thinking",
-        "score": 5.6395
+        "score": 5.6419
       },
       {
         "tag": "philosophy",
-        "score": 5.461
+        "score": 5.463
       },
       {
         "tag": "knowledge",
-        "score": 3.163
+        "score": 3.1649
       }
     ],
     "quote_count": 4
@@ -8555,7 +8563,7 @@
     "related": [
       {
         "tag": "work",
-        "score": 7.638
+        "score": 7.6411
       },
       {
         "tag": "jobs",
