@@ -59788,12 +59788,12 @@
   },
   {
     "quote": "...the owl of Minerva spreads its wings only with the coming of the dusk.",
-    "author": "Georg Wilhelm Friedrich Hegel",
-    "publication": "Elements of the Philosophy of Right",
+    "author": "G.W.F. Hegel",
+    "publication": "Philosophy of Right",
     "year": "1820",
     "isbn": null,
     "book_author": null,
-    "cover_url": "covers/elements-of-the-philosophy-of-right.webp",
+    "cover_url": "covers/philosophy-of-right.webp",
     "weighted_tags": [
       {
         "tag": "knowledge",
@@ -59814,11 +59814,15 @@
       {
         "tag": "complexity",
         "weight": 1
+      },
+      {
+        "tag": "learning",
+        "weight": 1
       }
     ],
     "goodreads_url": "https://www.goodreads.com/book/show/128987638",
     "id": "quote_1158",
-    "confidence": 1.0,
+    "confidence": 1,
     "needs_review": false,
     "notes": ""
   },
