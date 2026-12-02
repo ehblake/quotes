@@ -59881,5 +59881,41 @@
     "confidence": 1,
     "needs_review": false,
     "notes": ""
+  },
+  {
+    "quote": "It’s in the nature of the overbraided brass to build walls about the minds of men—as it is in the nature of the arts to tear those dark walls down.",
+    "author": "Nelson Algren",
+    "book_author": null,
+    "publication": "Chicago: City on the Make",
+    "year": "1951",
+    "isbn": null,
+    "cover_url": "covers/chicago-city-on-the-make.webp",
+    "goodreads_url": "https://www.goodreads.com/en/book/show/261521.Chicago",
+    "weighted_tags": [
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "authority",
+        "weight": 1
+      },
+      {
+        "tag": "power",
+        "weight": 1
+      },
+      {
+        "tag": "freedom",
+        "weight": 1
+      },
+      {
+        "tag": "the mind",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1161",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
   }
 ]
