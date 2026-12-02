@@ -4167,7 +4167,7 @@
     "quote": "Experience keeps a dear school, but fools will learn in no other, and scarce in that.",
     "author": "Benjamin Franklin",
     "year": "1732",
-    "publication": "Poor Richard's Almanack",
+    "publication": "Poor Richard’s Almanack",
     "notes": "",
     "confidence": 1,
     "needs_review": false,
@@ -4304,7 +4304,7 @@
     "filename_stem": "benjamin-franklin",
     "quote": "There are three things extremely hard: steel, a diamond, and to know one’s self.",
     "author": "Benjamin Franklin",
-    "year": "1750",
+    "year": "1732",
     "publication": "Poor Richard’s Almanack",
     "notes": "",
     "confidence": 1,
@@ -10969,7 +10969,7 @@
     "quote": "It is precisely reading which helps me to recover from my seriousness.",
     "author": "Friedrich Nietzsche",
     "year": "1888",
-    "publication": "Why I am so Wise",
+    "publication": "Why I am so wise",
     "notes": "",
     "confidence": 1.0,
     "needs_review": false,
@@ -43686,7 +43686,7 @@
   {
     "quote": "...things that come with little help from luck are more resistant to randomness.",
     "author": "Nassim Nicholas Taleb",
-    "publication": "Fooled By Randomness",
+    "publication": "Fooled by Randomness",
     "year": "2001",
     "isbn": null,
     "book_author": null,
@@ -48565,7 +48565,7 @@
     "confidence": 1.0,
     "needs_review": false,
     "notes": "",
-    "goodreads_url": "https://www.goodreads.com/book/show/18847694-the-collected-poems-of-wallace-stevens"
+    "goodreads_url": "https://www.goodreads.com/book/show/53022.The_Collected_Poems_of_W_B_Yeats"
   },
   {
     "quote": "If you challenge conventional wisdom, you will find ways to do things much better than they are currently done.",
