@@ -111,9 +111,10 @@ Interactive quote browser with tag-based navigation, book covers, and flying cov
 - **`primary_tags`** — Currently unused/empty on all quotes. Primary tag logic is handled by the `ALLOWED_PRIMARY_TAGS` allowlist in `build_tag_connections.py`.
 
 ### Important Files
-- `docs/quotes.json` - Tracked in git. `site/quotes.json` is **not** tracked but is kept in lockstep by `server.py` (every `/api/save*` endpoint writes both).
-- `site/tag_connections.json` and `docs/tag_connections.json` - Tag relationships
-- `docs/covers/` - Cover images (mostly `.webp` since the Mar 2026 conversion: ~571 files, 25 MB). `site/covers` is a symlink to `../docs/covers`. The root-level `covers/` is the source originals folder (mixed `.jpg`/`.webp`) and is **not** the served path.
+- `docs/quotes.json` - Tracked in git. `site/quotes.json` is **not** tracked but is kept in lockstep by `server.py` (every `/api/save*` endpoint writes both). Any script that edits one **must** edit both and verify they are byte-identical.
+- **When committing, always `git add docs/covers` alongside the JSON** — a cover written by the editor but left uncommitted ships a 404 on the live site.
+- `site/tag_connections.json` and `docs/tag_connections.json` - Tag relationships. Rebuild with `python3 build_tag_connections.py` (writes `site/`), then copy to `docs/`. **Never run `weight_tags.py`** for hand-added quotes — they use integer `weight: 1` and it recomputes the whole corpus.
+- `docs/covers/` - Cover images (mostly `.webp` since the Mar 2026 conversion: ~596 files, 26 MB). `site/covers` is a symlink to `../docs/covers`. The root-level `covers/` is the source originals folder (mixed `.jpg`/`.webp`) and is **not** the served path.
 
 ---
 
@@ -141,7 +142,44 @@ Interactive quote browser with tag-based navigation, book covers, and flying cov
 
 *Ask me to update this section at the end of each session!*
 
-### Last Session (Aug 17 2026) - Quote-Mark Audit, GoatCounter Analytics, 33 New Quotes & Tag Cleanup
+### Last Session (Dec 2 2026) - Manguel Batch, Split-Book Merges & Book-Block Fix
+
+- **14 quotes added** (`quote_1161`–`1174`): Algren → *Chicago: City on the Make*; **10 from Alberto Manguel's *A Reading Diary*** (de Beauvoir, Stevenson ×2, Cocteau, Goethe ×2, Flaubert, Voltaire, Machado de Assis cited-via, plus one of Manguel's own); Samuel Butler → existing *Note-Books*; Jean Dubuffet → new book *Art Brut: Jean Dubuffet's Revolution in Art* (Outsider Art Museum Amsterdam, 2019, ISBN 9789080604490 — **no Goodreads page exists**, field left empty).
+- **Book-block bug fixed** (commit `dde4a16`, Oct): `updateBookBlock()` *awaited* `fetchGoodreadsCover()` before rendering anything. `bookcover.longitood.com` is down, so the open socket hung and quotes without a local cover showed a **completely empty book block** — no title, author, year or Goodreads link. Now renders the text immediately and swaps in a web cover only if one arrives (guarded by `quotes[currentIndex]?.id === q.id`); the fetch got `AbortSignal.timeout(4000)`.
+- **Six split book entries merged** — each was appearing twice on the landing canvas because `publicationIndex` keys on the exact `publication` string:
+  - `City of Words` / `The City of Words` (cover files were byte-identical)
+  - `Archaic Revival` / `The Archaic Revival` (also had a 1991/1992 year split and **no Goodreads URL** on two quotes)
+  - `The New Dark Age` / `New Dark Age` (kept the title as printed on the cover)
+  - `Poor Richard's Almanack` — straight vs curly apostrophe (plus 1732/1750 year split)
+  - `Why I am so Wise` / `Why I am so wise`, `Fooled By Randomness` / `Fooled by Randomness` — casing only
+- **Yeats Goodreads link was pointing at Wallace Stevens** (`quote_0800`, "Things fall apart"). Found by a new corpus check: **one `goodreads_url` shared by two different `publication` values** — that check also surfaced three of the merges above. Worth re-running after any bulk edit.
+- **Hegel retitled**: `Elements of the Philosophy of Right` → **`Philosophy of Right`**, author → `G.W.F. Hegel`, new S. W. Dyde cover (user's editor edits). Title, author and cover now agree.
+- **Name fixes**: `Gustav Flaubert` → `Gustave Flaubert` (×2).
+- **Gotcha — uncommitted covers**: `a-reading-diary.webp` was written to disk by the editor but missed by a `git add docs/quotes.json`, so 11 quotes went live with a **404 cover** for several minutes. Always `git add docs/covers` alongside the JSON.
+- **Gotcha — browser cache**: `server.py` sent no `Cache-Control`, so the browser served a stale `quotes.json` and freshly-added quotes looked unsaved (`?q=<new id>` silently fell back to the canvas). Added `Cache-Control: no-store` for `.json`/`.html` in `site/server.py` (untracked, local dev only). Also fixed `_serve_cover()` to strip the query string so `covers/x.webp?cb=123` resolves.
+- **Totals**: 1087 quotes · 438 unique books · 217 primary tags · every quote has a publication and a cover; no year, Goodreads or cover splits remain.
+- **Commits**: `38ff932`, `2992f53`, `682dd2c`, `26ca25c`, `e2a34ed`, `9013b45` (all pushed → everyepigram.com)
+
+### Previous Session (Oct 13–17 2026) - 12 New Quotes & Data Corrections
+
+- **12 quotes added** (`quote_1149`–`1160`) by the user via the editor: Algren ×3, Toole + a Milton line cited via *A Confederacy of Dunces*, Wendell Berry ×3 (*Why I'm Not Going to Buy a Computer*), Tom Brown Jr., Hegel, and Orwell-via-Wright + Wright (*The God Test*, 2026).
+- **Audit of that batch**: *A Confederacy of Dunces* **1981 → 1980** (1981 is the Pulitzer year, not first publication); `Georg Hegel` → full name; `humans` → `humankind`; dropped a duplicate `artificial intelligence` tag where `ai` already existed.
+- **51 Goodreads URLs stripped of tracking params** (`?ref=nav_sb_ss_…`, `?from_search=true&qid=…`, `?srsltid=…`). Only the numeric ID matters; the slug is cosmetic.
+- **`Albert Herzen` → `Alexander Herzen`** (`quote_0590`) — the other 7 Herzen quotes were already correct.
+- **`Dana Meadows` → `Donella Meadows`** across all 5 *Thinking in Systems* quotes (four as `author`, `quote_0798` as `book_author` for the Berry line she cites).
+- **Title-length lesson**: *The God Test* was expanded to its official subtitle ("Artificial Intelligence and…"), which wrapped to three lines in the book block; reverted to "AI and…" at the user's request. **Cover filenames must be renamed to match `_slugify(publication)` whenever a title changes.**
+- **Commits**: `6c73b2c`, `dde4a16`, `2da3c96`
+
+### Previous Session (Aug 18–28 2026) - Deep-Link URLs, Full Data Audit & Orphan Sourcing
+
+- **Per-quote URLs + in-site Back** (commit `6c1124d`): id-based deep links (`?q=85` → `quote_0085`). Entering a quote from the canvas `pushState`s; quote-to-quote `replaceState`s so history doesn't bloat. Back from a quote returns to the canvas instead of leaving the site. `findIndexByQParam()` / `syncQuoteUrl()` / `popstate` handler.
+- **Fixed the "wrong book cover" bug** in the same commit: `publicationIndex` keys on the exact `publication` string, so two different books sharing a title string merged and a non-Yeats cover could open a Yeats quote.
+- **Full corpus audit** (`2139d0e`): linked 16 orphaned cover files, merged split book entries, deleted an empty record (`quote_0283`, failed extraction), normalized ~30 year inconsistencies, synced divergent Goodreads URLs.
+- **26 sourceless quotes rescued** (`72e46a8`, `8b9c5d4`): the site's load filter silently drops any quote missing `publication`, so these were invisible. The user identified sources for 17; 8 unsourceable ones were deleted. **Zero sourceless quotes remain.**
+- **Year rule established**: when a book's year is ambiguous across editions, **always use the earliest** (`16d29a0`). *Essays & Aphorisms* → 1851, *Agnes Martin: Writings* → 2005, *Conversations with Kafka* → 1953. Saved to auto-memory.
+- **Commits**: `6c1124d`, `7fa6d4d`, `2139d0e`, `72e46a8`, `8b9c5d4`, `16d29a0`
+
+### Previous Session (Aug 17 2026) - Quote-Mark Audit, GoatCounter Analytics, 33 New Quotes & Tag Cleanup
 
 - **Quote-mark audit**: scanned all quotes for stray/extra quote marks (site wraps quote text in its own curly quotes at render time, so marks baked into the data display doubled). Found 1 real offender: quote_1080 ("Maps created empire." — Harley via Zuboff) was fully wrapped in `“”` in the data. quote_1077 flagged but fine (balanced internal quotations).
 - **User fixes via editor** (commit `93ba7d8`): stripped quote_1080's outer marks, Camus *The Fall* year 2004→1956, trimmed Pater quote to short version, deleted the Pleonexia definition card (quote_1058 — definitions live elsewhere).
