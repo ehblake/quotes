@@ -46551,12 +46551,12 @@
   },
   {
     "quote": "...memory resembles a library in alphabetical disorder, and with no collected works by anyone.",
-    "author": "Alberto Manguel",
-    "publication": "Curiosity",
-    "year": "2015",
+    "author": "Joseph Brodsky",
+    "publication": "Less Than One: Selected Essays",
+    "year": "1986",
     "isbn": null,
     "book_author": null,
-    "cover_url": "covers/curiosity.webp",
+    "cover_url": "covers/less-than-one-selected-essays.webp",
     "weighted_tags": [
       {
         "tag": "memory",
@@ -46587,8 +46587,8 @@
     "confidence": 1.0,
     "needs_review": false,
     "notes": "",
-    "goodreads_url": "https://www.goodreads.com/book/show/137660201-curiosity-by-alberto-manguel",
-    "book_description": "*Curiosity* by Alberto Manguel explores the profound human trait of inquisitiveness through a series of essays that delve into literature, philosophy, and history. Manguel examines how curiosity drives the quest for knowledge and shapes the intellectual and cultural landscapes across time."
+    "goodreads_url": "https://www.goodreads.com/book/show/320599.Less_Than_One",
+    "book_description": null
   },
   {
     "quote": "To write history is to cite it...",
@@ -60349,6 +60349,1450 @@
       }
     ],
     "id": "quote_1174",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "...without a system of formal constraints there are no creative acts.",
+    "author": "Noam Chomsky",
+    "book_author": null,
+    "publication": "On Anarchism",
+    "year": "2013",
+    "isbn": "9781595589101",
+    "cover_url": "covers/on-anarchism.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/17290815.On_Anarchism",
+    "weighted_tags": [
+      {
+        "tag": "creativity",
+        "weight": 1
+      },
+      {
+        "tag": "freedom",
+        "weight": 1
+      },
+      {
+        "tag": "rules",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "making",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1175",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "...to inquire and to create — these are the centres around which all human pursuits more or less directly revolve.",
+    "author": "Wilhelm von Humboldt",
+    "book_author": "Noam Chomsky",
+    "publication": "On Anarchism",
+    "year": "2013",
+    "isbn": "9781595589101",
+    "cover_url": "covers/on-anarchism.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/17290815.On_Anarchism",
+    "weighted_tags": [
+      {
+        "tag": "curiosity",
+        "weight": 1
+      },
+      {
+        "tag": "creativity",
+        "weight": 1
+      },
+      {
+        "tag": "purpose",
+        "weight": 1
+      },
+      {
+        "tag": "humanity",
+        "weight": 1
+      },
+      {
+        "tag": "knowledge",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1176",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "...man never regards what he possesses as so much his own, as what he does.",
+    "author": "Wilhelm von Humboldt",
+    "book_author": "Noam Chomsky",
+    "publication": "On Anarchism",
+    "year": "2013",
+    "isbn": "9781595589101",
+    "cover_url": "covers/on-anarchism.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/17290815.On_Anarchism",
+    "weighted_tags": [
+      {
+        "tag": "work",
+        "weight": 1
+      },
+      {
+        "tag": "ownership",
+        "weight": 1
+      },
+      {
+        "tag": "identity",
+        "weight": 1
+      },
+      {
+        "tag": "making",
+        "weight": 1
+      },
+      {
+        "tag": "property",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1177",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "In every work of genius we recognize our own rejected thoughts: they come back to us with a certain alienated majesty.",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "genius",
+        "weight": 1
+      },
+      {
+        "tag": "ideas",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "recognition",
+        "weight": 1
+      },
+      {
+        "tag": "the self",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1178",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "I am ashamed to think how easily we capitulate to badges and names, to large societies and dead institutions.",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "conformity",
+        "weight": 1
+      },
+      {
+        "tag": "institutions",
+        "weight": 1
+      },
+      {
+        "tag": "individuality",
+        "weight": 1
+      },
+      {
+        "tag": "society",
+        "weight": 1
+      },
+      {
+        "tag": "shame",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1179",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "A foolish consistency is the hobgoblin of little minds, adored by little statesmen and philosophers and divines. With consistency a great soul has simply nothing to do.",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "consistency",
+        "weight": 1
+      },
+      {
+        "tag": "the mind",
+        "weight": 1
+      },
+      {
+        "tag": "individuality",
+        "weight": 1
+      },
+      {
+        "tag": "philosophy",
+        "weight": 1
+      },
+      {
+        "tag": "foolishness",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1180",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Your genuine action will explain itself and will explain your other genuine actions. Your conformity explains nothing.",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "action",
+        "weight": 1
+      },
+      {
+        "tag": "conformity",
+        "weight": 1
+      },
+      {
+        "tag": "honesty",
+        "weight": 1
+      },
+      {
+        "tag": "individuality",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1181",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Every new mind is a new classification.",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "the mind",
+        "weight": 1
+      },
+      {
+        "tag": "ideas",
+        "weight": 1
+      },
+      {
+        "tag": "individuality",
+        "weight": 1
+      },
+      {
+        "tag": "knowledge",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1182",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "The soul is no traveller; the wise man stays at home...",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "travel",
+        "weight": 1
+      },
+      {
+        "tag": "wisdom",
+        "weight": 1
+      },
+      {
+        "tag": "home",
+        "weight": 1
+      },
+      {
+        "tag": "the self",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1183",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Insist on yourself; never imitate. Your own gift you can present every moment with the cumulative force of a whole life’s cultivation...",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "individuality",
+        "weight": 1
+      },
+      {
+        "tag": "imitation",
+        "weight": 1
+      },
+      {
+        "tag": "talent",
+        "weight": 1
+      },
+      {
+        "tag": "the self",
+        "weight": 1
+      },
+      {
+        "tag": "life",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1184",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "...the ear and the tongue are two organs of one nature.",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "language",
+        "weight": 1
+      },
+      {
+        "tag": "the senses",
+        "weight": 1
+      },
+      {
+        "tag": "talking",
+        "weight": 1
+      },
+      {
+        "tag": "nature",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1185",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Society is a wave. The wave moves onward, but the water of which it is composed does not.",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "society",
+        "weight": 1
+      },
+      {
+        "tag": "change",
+        "weight": 1
+      },
+      {
+        "tag": "progress",
+        "weight": 1
+      },
+      {
+        "tag": "humanity",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1186",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "All men plume themselves on the improvement of society, and no man improves.",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "society",
+        "weight": 1
+      },
+      {
+        "tag": "improvement",
+        "weight": 1
+      },
+      {
+        "tag": "progress",
+        "weight": 1
+      },
+      {
+        "tag": "humanity",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1187",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Society acquires new arts and loses old instincts.",
+    "author": "Ralph Waldo Emerson",
+    "book_author": null,
+    "publication": "Self-Reliance",
+    "year": "1841",
+    "isbn": null,
+    "cover_url": "covers/self-reliance.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/1760630.Self_Reliance",
+    "weighted_tags": [
+      {
+        "tag": "society",
+        "weight": 1
+      },
+      {
+        "tag": "progress",
+        "weight": 1
+      },
+      {
+        "tag": "technology",
+        "weight": 1
+      },
+      {
+        "tag": "instinct",
+        "weight": 1
+      },
+      {
+        "tag": "loss",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1188",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "The whole history of the world is about people making things.",
+    "author": "Kiki Smith",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "making",
+        "weight": 1
+      },
+      {
+        "tag": "history",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "humanity",
+        "weight": 1
+      },
+      {
+        "tag": "work",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1189",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "When we are no longer children, we are already dead.",
+    "author": "Constantin Brancusi",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "childhood",
+        "weight": 1
+      },
+      {
+        "tag": "death",
+        "weight": 1
+      },
+      {
+        "tag": "play",
+        "weight": 1
+      },
+      {
+        "tag": "imagination",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1190",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Theories are samples without value: only action counts.",
+    "author": "Constantin Brancusi",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "action",
+        "weight": 1
+      },
+      {
+        "tag": "theory",
+        "weight": 1
+      },
+      {
+        "tag": "doing",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1191",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "I love only objects without value, junk, and if what’s worth nothing were expensive, I would have gone broke a long time ago.",
+    "author": "Pablo Picasso",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "objects",
+        "weight": 1
+      },
+      {
+        "tag": "values",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "collecting",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1192",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Most ideas that are successful are ludicrously simple.",
+    "author": "Sol LeWitt",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "ideas",
+        "weight": 1
+      },
+      {
+        "tag": "simplicity",
+        "weight": 1
+      },
+      {
+        "tag": "success",
+        "weight": 1
+      },
+      {
+        "tag": "creativity",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1193",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "I think the rage to understand comes from the fact that you do not ask the right question.",
+    "author": "Louise Bourgeois",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "understanding",
+        "weight": 1
+      },
+      {
+        "tag": "questions",
+        "weight": 1
+      },
+      {
+        "tag": "curiosity",
+        "weight": 1
+      },
+      {
+        "tag": "knowledge",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1194",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "If you want to change your art change your habits.",
+    "author": "Clement Greenberg",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "habits",
+        "weight": 1
+      },
+      {
+        "tag": "change",
+        "weight": 1
+      },
+      {
+        "tag": "process",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1195",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "In the art world, working with clay is like being a member of the wrong race.",
+    "author": "Ken Price",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "craft",
+        "weight": 1
+      },
+      {
+        "tag": "materials",
+        "weight": 1
+      },
+      {
+        "tag": "prejudice",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1196",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "You may need to be alone to figure it out.",
+    "author": "Ken Price",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "solitude",
+        "weight": 1
+      },
+      {
+        "tag": "thinking",
+        "weight": 1
+      },
+      {
+        "tag": "process",
+        "weight": 1
+      },
+      {
+        "tag": "understanding",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1197",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "It needs to come from your own experience (other people aren’t living your life).",
+    "author": "Ken Price",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "experience",
+        "weight": 1
+      },
+      {
+        "tag": "individuality",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "life",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1198",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "There is no single formula for the creative process.",
+    "author": "Ken Price",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "creativity",
+        "weight": 1
+      },
+      {
+        "tag": "process",
+        "weight": 1
+      },
+      {
+        "tag": "rules",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1199",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Just because we want to make something is enough justification.",
+    "author": "Ken Price",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "making",
+        "weight": 1
+      },
+      {
+        "tag": "creativity",
+        "weight": 1
+      },
+      {
+        "tag": "purpose",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1200",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "If you have to talk a lot about the work, it’s probably not functioning well visually.",
+    "author": "Ken Price",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "talking",
+        "weight": 1
+      },
+      {
+        "tag": "seeing",
+        "weight": 1
+      },
+      {
+        "tag": "simplicity",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1201",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "What comes into appearance must segregate in order to appear.",
+    "author": "Johann Wolfgang von Goethe",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "perception",
+        "weight": 1
+      },
+      {
+        "tag": "appearance",
+        "weight": 1
+      },
+      {
+        "tag": "seeing",
+        "weight": 1
+      },
+      {
+        "tag": "nature",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1202",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "The intention of phenomenal art is simply the gift of seeing a little more today than you did yesterday.",
+    "author": "Robert Irwin",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "seeing",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "perception",
+        "weight": 1
+      },
+      {
+        "tag": "attention",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1203",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "...everything there is to know is not already known.",
+    "author": "Robert Irwin",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "knowledge",
+        "weight": 1
+      },
+      {
+        "tag": "the unknown",
+        "weight": 1
+      },
+      {
+        "tag": "curiosity",
+        "weight": 1
+      },
+      {
+        "tag": "discovery",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1204",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Waste is our immediate unwanted past.",
+    "author": "Mierle Laderman Ukeles",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "waste",
+        "weight": 1
+      },
+      {
+        "tag": "the past",
+        "weight": 1
+      },
+      {
+        "tag": "objects",
+        "weight": 1
+      },
+      {
+        "tag": "consumption",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1205",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Some artists confuse new materials with new ideas.",
+    "author": "Sol LeWitt",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "artists",
+        "weight": 1
+      },
+      {
+        "tag": "ideas",
+        "weight": 1
+      },
+      {
+        "tag": "materials",
+        "weight": 1
+      },
+      {
+        "tag": "the new",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1206",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "There seems to be a rule of law that the more conscious knowledge you develop, the more you can expand your consciousness. The artist takes advantage of this law.",
+    "author": "Anne Truitt",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "knowledge",
+        "weight": 1
+      },
+      {
+        "tag": "consciousness",
+        "weight": 1
+      },
+      {
+        "tag": "artists",
+        "weight": 1
+      },
+      {
+        "tag": "learning",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1207",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "The part of the work which surprises me invariably leads to new works.",
+    "author": "Richard Serra",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "surprise",
+        "weight": 1
+      },
+      {
+        "tag": "process",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "discovery",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1208",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "...there is no neutral site.",
+    "author": "Richard Serra",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "place",
+        "weight": 1
+      },
+      {
+        "tag": "context",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "power",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1209",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Every context has its frame and its ideological overtones.",
+    "author": "Richard Serra",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "context",
+        "weight": 1
+      },
+      {
+        "tag": "ideology",
+        "weight": 1
+      },
+      {
+        "tag": "perception",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1210",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "The job of the artist is to find reality. There are millions of routes to reality, and they’re changing all the time.",
+    "author": "Richard Tuttle",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "reality",
+        "weight": 1
+      },
+      {
+        "tag": "artists",
+        "weight": 1
+      },
+      {
+        "tag": "truth",
+        "weight": 1
+      },
+      {
+        "tag": "change",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1211",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Art is an extremely personal thing. Art is not a profession; art is existence.",
+    "author": "Christo",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "existence",
+        "weight": 1
+      },
+      {
+        "tag": "work",
+        "weight": 1
+      },
+      {
+        "tag": "identity",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1212",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "Museums, like asylums and jails, have wards and cells — in other words, neutral rooms called galleries.",
+    "author": "Robert Smithson",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "museums",
+        "weight": 1
+      },
+      {
+        "tag": "institutions",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "power",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1213",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "I don’t have any fixed ideas: my brain is empty, like the inside of a basketball, and I have to go find them. I’m inspired by anything.",
+    "author": "Michael Heizer",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "ideas",
+        "weight": 1
+      },
+      {
+        "tag": "inspiration",
+        "weight": 1
+      },
+      {
+        "tag": "the mind",
+        "weight": 1
+      },
+      {
+        "tag": "creativity",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1214",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "A walk moves through life, it is physical but afterwards invisible.",
+    "author": "Richard Long",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "walking",
+        "weight": 1
+      },
+      {
+        "tag": "time",
+        "weight": 1
+      },
+      {
+        "tag": "the body",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1215",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "To express yourself you need a reason, but expressing yourself is a reason.",
+    "author": "Ai Weiwei",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "expression",
+        "weight": 1
+      },
+      {
+        "tag": "purpose",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "freedom",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1216",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "The most important sculptural project going on today is shaping the future of planet Earth.",
+    "author": "Olafur Eliasson",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "the future",
+        "weight": 1
+      },
+      {
+        "tag": "nature",
+        "weight": 1
+      },
+      {
+        "tag": "art",
+        "weight": 1
+      },
+      {
+        "tag": "the earth",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1217",
+    "confidence": 1.0,
+    "needs_review": false,
+    "notes": ""
+  },
+  {
+    "quote": "I always seem to need to be doing something that I don’t fully understand.",
+    "author": "Martin Puryear",
+    "book_author": "Douglas Dreishpoon",
+    "publication": "Modern Sculpture: Artists in Their Own Words",
+    "year": "2022",
+    "isbn": "9780520297494",
+    "cover_url": "covers/modern-sculpture-artists-in-their-own-words.webp",
+    "goodreads_url": "https://www.goodreads.com/book/show/60675813-modern-sculpture",
+    "weighted_tags": [
+      {
+        "tag": "understanding",
+        "weight": 1
+      },
+      {
+        "tag": "process",
+        "weight": 1
+      },
+      {
+        "tag": "doing",
+        "weight": 1
+      },
+      {
+        "tag": "the unknown",
+        "weight": 1
+      }
+    ],
+    "id": "quote_1218",
     "confidence": 1.0,
     "needs_review": false,
     "notes": ""
