@@ -1101,7 +1101,7 @@
     "quote": "The word exotic comes from the Greek, exotikos, meaning “outside,” that is to say, that which is not contained within the city’s walls.",
     "author": "Alberto Manguel",
     "year": "2007",
-    "publication": "City of Words",
+    "publication": "The City of Words",
     "notes": "",
     "confidence": 1,
     "needs_review": false,
@@ -1111,7 +1111,7 @@
     "publisher": "Canadian Broadcasting Corporation (CBC Audio)",
     "open_library_key": "/works/OL42547W",
     "catalog_notes": "Found ISBN: 9780660197296; Year from Open Library: 2007",
-    "cover_url": "covers/city-of-words.webp",
+    "cover_url": "covers/the-city-of-words.webp",
     "_flickr_id": "53819022196",
     "_match_score": 180,
     "tags": [
@@ -33445,7 +33445,7 @@
         "relevance": 0.35
       }
     ],
-    "goodreads_url": null,
+    "goodreads_url": "https://www.goodreads.com/book/show/209929008-the-archaic-revival-by-terence-mckenna",
     "book_author": null,
     "cover_url": "covers/the-archaic-revival.webp",
     "book_description": null
@@ -33524,7 +33524,7 @@
         "relevance": 0.34
       }
     ],
-    "goodreads_url": null,
+    "goodreads_url": "https://www.goodreads.com/book/show/209929008-the-archaic-revival-by-terence-mckenna",
     "book_author": null,
     "cover_url": "covers/the-archaic-revival.webp",
     "book_description": null
@@ -42994,11 +42994,11 @@
   {
     "quote": "The most merciful thing in the world, I think, is the inability of the human mind to correlate all its contents.",
     "author": "H.P. Lovecraft",
-    "publication": "The New Dark Age",
+    "publication": "New Dark Age",
     "year": "2018",
     "isbn": null,
     "book_author": "James Bridle",
-    "cover_url": "covers/the-new-dark-age.webp",
+    "cover_url": "covers/new-dark-age.webp",
     "weighted_tags": [
       {
         "tag": "the mind",
@@ -43034,11 +43034,11 @@
   {
     "quote": "We live on a placid island of ignorance in the midst of black seas of infinity, and it was not meant that we should voyage far.",
     "author": "H.P. Lovecraft",
-    "publication": "The New Dark Age",
+    "publication": "New Dark Age",
     "year": "2018",
     "isbn": null,
     "book_author": "James Bridle",
-    "cover_url": "covers/the-new-dark-age.webp",
+    "cover_url": "covers/new-dark-age.webp",
     "weighted_tags": [
       {
         "tag": "ignorance",
@@ -48362,11 +48362,11 @@
   {
     "quote": "We squint at existence through thick veils of personal and societal ignorance... The difference between us and Helen Keller is that she knew she was deaf and blind.",
     "author": "Tom Robbins",
-    "publication": "Archaic Revival",
-    "year": "1992",
+    "publication": "The Archaic Revival",
+    "year": "1991",
     "isbn": null,
     "book_author": "Terence McKenna",
-    "cover_url": "covers/archaic-revival.webp",
+    "cover_url": "covers/the-archaic-revival.webp",
     "weighted_tags": [
       {
         "tag": "existence",
