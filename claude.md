@@ -114,7 +114,8 @@ Interactive quote browser with tag-based navigation, book covers, and flying cov
 - `docs/quotes.json` - Tracked in git. `site/quotes.json` is **not** tracked but is kept in lockstep by `server.py` (every `/api/save*` endpoint writes both). Any script that edits one **must** edit both and verify they are byte-identical.
 - **When committing, always `git add docs/covers` alongside the JSON** — a cover written by the editor but left uncommitted ships a 404 on the live site.
 - `site/tag_connections.json` and `docs/tag_connections.json` - Tag relationships. Rebuild with `python3 build_tag_connections.py` (writes `site/`), then copy to `docs/`. **Never run `weight_tags.py`** for hand-added quotes — they use integer `weight: 1` and it recomputes the whole corpus.
-- `docs/covers/` - Cover images (mostly `.webp` since the Mar 2026 conversion: ~596 files, 26 MB). `site/covers` is a symlink to `../docs/covers`. The root-level `covers/` is the source originals folder (mixed `.jpg`/`.webp`) and is **not** the served path.
+- `docs/covers/` - **The only cover folder that matters**: 599 `.webp` files, 26 MB, and the served path. `site/covers` is a symlink to `../docs/covers`.
+- The root-level `covers/` was the pre-webp originals folder. It had decayed to 56 stale files (43 exact duplicates of `docs/covers`, 13 superseded `.jpg` originals, none referenced by any quote) and was emptied in Dec 2026. `server.py` recreates it empty on startup and still writes uploaded covers to both it and `docs/covers`, so **don't treat a file appearing there as a backup** — `docs/covers` is the one to commit.
 
 ---
 
